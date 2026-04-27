@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import ast, pathlib; [ast.parse\\(p.read_text\\(\\)\\) for p in pathlib.Path\\('swing_pkg'\\).rglob\\('*.py'\\)]; print\\('syntax ok'\\)\")",
+      "Bash(python -c ':*)",
+      "Bash(python -m unittest swing_pkg.tests.test_scoring_engine swing_pkg.tests.test_classification swing_pkg.tests.test_backtest)",
+      "Bash(python3 -c \"import PySide6; print\\('PySide6 ok'\\)\")",
+      "Bash(python3 -c \"import PyQt6; print\\('PyQt6 ok'\\)\")",
+      "Bash(python3 -c \"import dearpygui; print\\('DPG ok'\\)\")",
+      "Bash(python3 -c \"import pyqtgraph; print\\('pyqtgraph ok'\\)\")",
+      "Bash(python3 -c \"import matplotlib; print\\('matplotlib ok'\\)\")",
+      "Bash(python3:*)",
+      "Bash(python -m pytest swing_pkg/tests/test_scoring_engine.py -v)",
+      "Bash(python -c ' *)",
+      "Bash(dir \"C:\\\\Users\\\\willf\\\\AppData\\\\Local\\\\Python\\\\Scripts\")",
+      "Bash(python -m pytest tests/test_normalization.py tests/test_smoothing.py tests/test_regime.py tests/test_risk_model.py tests/test_value_opportunity.py tests/test_versioning.py tests/test_execution_model.py -x --tb=short -q)",
+      "Bash(python -m pytest tests/test_normalization.py tests/test_smoothing.py tests/test_regime.py tests/test_risk_model.py tests/test_value_opportunity.py tests/test_versioning.py tests/test_execution_model.py tests/test_history_store.py tests/test_peer_group.py -x --tb=short -q)",
+      "Bash(python -m pytest tests/ -x --tb=short -q)",
+      "Bash(python *)",
+      "Bash(pip install *)"
+    ]
+  }
+}

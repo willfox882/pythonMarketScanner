@@ -1,0 +1,105 @@
+{
+  "ticker": "TSLA",
+  "run_id": "unknown",
+  "scoring_version": "3.1.0",
+  "generated_at": "2026-04-24T23:44:42.840597+00:00",
+  "sections": {
+    "executive_summary": {
+      "label": "Watch",
+      "color": "#ffd740",
+      "smoothed_conviction": 50.0,
+      "raw_conviction": 50.0,
+      "alpha_used": 0.35,
+      "regime": "UNKNOWN",
+      "narrative": "Conviction score 50.0 \u2192 <strong>Watch</strong>. Regime: UNKNOWN. Smoothing alpha: 0.350. Mixed signals; reduce size or wait for better entry."
+    },
+    "top_drivers": {
+      "technical_score": 50.0,
+      "fundamental_score": 50.0,
+      "risk_penalty": 0.0,
+      "value_opportunity_score": 0.0,
+      "technical_pct": 50.0,
+      "fundamental_pct": 50.0,
+      "vo_pct": 0.0,
+      "top_contributors": []
+    },
+    "data_quality": {
+      "overall_quality": 1.0,
+      "quality_label": "Good",
+      "passes_threshold": true,
+      "timestamp": "2026-04-24T23:44:42.840474+00:00"
+    },
+    "fundamental": {
+      "fundamental_score": 50.0,
+      "peer_tickers": [],
+      "peer_rank": null,
+      "metrics_rows": [
+        [
+          "Fundamental Score",
+          50.0
+        ],
+        [
+          "Peer Group Size",
+          0
+        ]
+      ]
+    },
+    "technical": {
+      "technical_score": 50.0,
+      "price": null,
+      "ema20": null,
+      "ema50": null,
+      "ema200": null,
+      "rsi": null,
+      "macd_hist": null,
+      "volume_zscore": null,
+      "breakout_distance_pct": null,
+      "sparkline_values": [],
+      "narrative": "Insufficient data for technical narrative."
+    },
+    "risk_profile": {
+      "risk_penalty": 0.0,
+      "risk_flags": [],
+      "pullback_quality": "",
+      "regime_score": 0.0,
+      "narrative": "Risk profile is clean."
+    },
+    "execution": {
+      "expected_spread_pct": 0.0001,
+      "expected_slippage_pct": 0.00520346,
+      "suggested_adv_pct": 0.5,
+      "reference_adv": 1000000.0,
+      "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.06 bps (spread 0.01 + slippage 0.52 bps one-way)."
+    },
+    "catalysts": {
+      "volume_zscore": 0.0,
+      "abnormal_volume": false,
+      "sector_move_proxy": false,
+      "news_proxy_active": false,
+      "note": "No abnormal catalyst proxy detected."
+    },
+    "checklist": {
+      "items": [
+        "Conviction label: Watch",
+        "Regime: UNKNOWN",
+        "\u25e6 Wait for conviction > 60 before adding",
+        "\u25e6 Reduce position if held; do not add"
+      ],
+      "n_items": 4
+    },
+    "appendix": {
+      "ticker": "TSLA",
+      "run_id": "unknown",
+      "scoring_version": "3.1.0",
+      "report_date": "2026-04-24",
+      "peer_tickers": [],
+      "raw_exposures": {
+        "technical_score": null,
+        "fundamental_score": null,
+        "risk_penalty": null,
+        "vo_score": null,
+        "alpha_used": null
+      }
+    }
+  }
+}

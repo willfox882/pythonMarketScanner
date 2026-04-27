@@ -1,0 +1,78 @@
+{
+  "AAPL": {
+    "ticker": "AAPL",
+    "timestamp": "2026-04-24T12:51:00.617772",
+    "scoring_version": "3.1.0",
+    "data_quality": {
+      "overall": 0.95,
+      "reduced_confidence": false,
+      "history_len": 252,
+      "info_present": true,
+      "financials_present": true
+    },
+    "conviction": {
+      "raw": 40.33,
+      "smoothed": 40.33,
+      "alpha_used": 0.406,
+      "smoothing_init": "raw_fallback"
+    },
+    "component_vector": {
+      "technical": 66.56,
+      "fundamental": 65.11,
+      "risk_penalty": 18.07,
+      "vo_bonus": 0.0,
+      "valuation_adj": -1.0
+    },
+    "technical_audit": {
+      "trend": 1.0,
+      "momentum": 0.401,
+      "breakout": 0.818,
+      "volume": 0.03,
+      "volatility": 0.975
+    },
+    "fundamental_audit": {
+      "peer_method": "sector_only",
+      "sub_scores": {
+        "sector_value": 0.564,
+        "growth": 0.341,
+        "margin": 1.0,
+        "leverage": 0.658,
+        "accruals": 0.985
+      },
+      "sub_scores_shrunk": {}
+    },
+    "risk_audit": {
+      "penalty": 18.07,
+      "flags": [
+        "Earnings in 6d"
+      ],
+      "features": {
+        "ann_vol": 0.26246554088363555,
+        "beta": 0.9350836562134863,
+        "corr_spy": 0.5509168806210617,
+        "days_to_earnings": 6.0,
+        "debt_equity": 1.0263,
+        "dollar_volume": 11151791296.1625,
+        "max_recent_gap_pct": 0.6882067111409766
+      }
+    },
+    "factor_audit": {
+      "market_beta": 0.0,
+      "condition_number": 0.0,
+      "notes": [
+        "Missing factor data: SPY",
+        "Missing factor data: IWM",
+        "Missing factor data: IVE",
+        "Missing factor data: IVW",
+        "Missing factor data: MTUM",
+        "Missing factor data: QUAL",
+        "Insufficient factor data: exposures set to zero"
+      ],
+      "r_squared": 0.0
+    },
+    "regime_audit": {
+      "score": 0.4474,
+      "label": "BULLISH"
+    }
+  }
+}

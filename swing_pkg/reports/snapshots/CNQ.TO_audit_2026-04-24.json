@@ -1,0 +1,142 @@
+{
+  "ticker": "CNQ.TO",
+  "run_id": "audit",
+  "scoring_version": "3.1.0",
+  "generated_at": "2026-04-24T19:53:14.694850+00:00",
+  "sections": {
+    "executive_summary": {
+      "label": "Watch",
+      "color": "#ffd740",
+      "smoothed_conviction": 46.99,
+      "raw_conviction": 46.99,
+      "alpha_used": 0.3512,
+      "regime": "BULLISH",
+      "narrative": "Conviction score 47.0 \u2192 <strong>Watch</strong>. Regime: BULLISH. Smoothing alpha: 0.351. Mixed signals; reduce size or wait for better entry."
+    },
+    "top_drivers": {
+      "technical_score": 33.27,
+      "fundamental_score": 82.78,
+      "risk_penalty": 12.24,
+      "value_opportunity_score": 0.0,
+      "technical_pct": 28.7,
+      "fundamental_pct": 71.3,
+      "vo_pct": 0.0,
+      "top_contributors": []
+    },
+    "data_quality": {
+      "overall_quality": 1.0,
+      "quality_label": "Good",
+      "passes_threshold": true,
+      "timestamp": "2026-04-24T19:53:14.694481+00:00"
+    },
+    "fundamental": {
+      "fundamental_score": 82.78,
+      "peer_tickers": [],
+      "peer_rank": null,
+      "metrics_rows": [
+        [
+          "Fundamental Score",
+          82.78
+        ],
+        [
+          "Peer Group Size",
+          0
+        ],
+        [
+          "P/E (trailing)",
+          12.06
+        ],
+        [
+          "PEG Ratio",
+          3.42
+        ],
+        [
+          "Revenue Growth (1Y)",
+          "1.5%"
+        ],
+        [
+          "Profit Margin",
+          "27.9%"
+        ]
+      ]
+    },
+    "technical": {
+      "technical_score": 33.27,
+      "price": 60.58,
+      "ema20": 62.8213,
+      "ema50": 61.2503,
+      "ema200": 51.4644,
+      "rsi": 33.27,
+      "macd_hist": -0.6067,
+      "volume_zscore": -1.434,
+      "breakout_distance_pct": -12.78,
+      "sparkline_values": [
+        69.46,
+        68.83,
+        67.86,
+        64.64,
+        66.15,
+        67.23,
+        68.23,
+        64.12,
+        63.14,
+        64.16,
+        64.68,
+        62.8,
+        62.91,
+        63.47,
+        58.81,
+        59.03,
+        60.55,
+        61.11,
+        62.21,
+        60.58
+      ],
+      "narrative": "RSI 33 is oversold \u2014 potential mean-reversion. Price above 200-EMA long-term support."
+    },
+    "risk_profile": {
+      "risk_penalty": 12.24,
+      "risk_flags": [],
+      "pullback_quality": "",
+      "regime_score": 0.4474,
+      "narrative": "Moderate risk penalty (12.2 pts)."
+    },
+    "execution": {
+      "expected_spread_pct": 6.208e-05,
+      "expected_slippage_pct": 0.00520346,
+      "suggested_adv_pct": 0.5,
+      "reference_adv": 17135586.0,
+      "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.05 bps (spread 0.01 + slippage 0.52 bps one-way)."
+    },
+    "catalysts": {
+      "volume_zscore": 0.0,
+      "abnormal_volume": false,
+      "sector_move_proxy": false,
+      "news_proxy_active": false,
+      "note": "No abnormal catalyst proxy detected."
+    },
+    "checklist": {
+      "items": [
+        "Conviction label: Watch",
+        "Regime: BULLISH",
+        "\u25e6 Wait for conviction > 60 before adding",
+        "\u25e6 Reduce position if held; do not add"
+      ],
+      "n_items": 4
+    },
+    "appendix": {
+      "ticker": "CNQ.TO",
+      "run_id": "audit",
+      "scoring_version": "3.1.0",
+      "report_date": "2026-04-24",
+      "peer_tickers": [],
+      "raw_exposures": {
+        "technical_score": 33.27,
+        "fundamental_score": 82.78,
+        "risk_penalty": 12.24,
+        "vo_score": null,
+        "alpha_used": 0.3512
+      }
+    }
+  }
+}

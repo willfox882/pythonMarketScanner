@@ -1,0 +1,276 @@
+ticker,classification,final_score,tech_score,fund_score,risk_penalty,sector,beta,rsi_14,ann_vol,risk_flags,contributors
+MU,Bullish Setup,60.37,50.00,89.37,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:1.00
+META,Neutral Watchlist,59.87,50.00,78.04,0.00,Communication Services,,,,,fund:margin:1.00; fund:accruals:1.00
+IONQ,Neutral Watchlist,59.48,50.00,81.03,0.00,Technology,,,,,fund:accruals:1.00; fund:sector_value:0.97
+EIX,Neutral Watchlist,59.06,50.00,84.47,0.00,Utilities,,,,,fund:accruals:1.00; fund:margin:0.94
+DAL,Neutral Watchlist,58.17,50.00,76.19,0.00,Industrials,,,,,fund:accruals:1.00; fund:sector_value:0.86
+TD.TO,Neutral Watchlist,57.76,50.00,77.23,0.00,Financial Services,,,,,fund:margin:1.00; fund:sector_value:0.90
+TSM,Neutral Watchlist,56.84,50.00,81.79,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:1.00
+ALL,Neutral Watchlist,56.77,50.00,72.20,0.00,Financial Services,,,,,fund:sector_value:1.00; fund:accruals:0.99
+CNQ.TO,Neutral Watchlist,56.46,50.00,81.94,0.00,Energy,,,,,fund:margin:1.00; fund:accruals:1.00
+RCL,Neutral Watchlist,56.44,50.00,76.98,0.00,Consumer Cyclical,,,,,fund:accruals:1.00; fund:margin:0.96
+LULU,Neutral Watchlist,56.40,50.00,71.13,0.00,Consumer Cyclical,,,,,fund:accruals:1.00; fund:leverage:0.88
+MO,Neutral Watchlist,56.30,71.06,66.62,9.88,Consumer Defensive,-0.3201090161679581,55.72421905125689,0.23889367755670413,Earnings in 5d,tech:trend:1.00; tech:volatility:0.98; fund:margin:1.00; fund:accruals:1.00
+LCID,Neutral Watchlist,56.12,50.00,73.20,0.00,Consumer Cyclical,,,,,fund:sector_value:0.96; fund:growth:0.96
+BNS.TO,Neutral Watchlist,56.07,50.00,76.06,0.00,Financial Services,,,,,fund:margin:1.00; fund:accruals:0.98
+NTR,Neutral Watchlist,54.97,50.00,69.92,0.00,Basic Materials,,,,,fund:accruals:1.00; fund:leverage:0.84
+APA,Neutral Watchlist,54.56,50.00,67.32,0.00,Energy,,,,,fund:sector_value:1.00; fund:accruals:1.00
+UAL,Neutral Watchlist,54.50,50.00,71.42,0.00,Industrials,,,,,fund:accruals:1.00; fund:sector_value:0.90
+CB,Neutral Watchlist,53.82,50.00,69.49,0.00,Financial Services,,,,,fund:accruals:1.00; fund:sector_value:0.86
+MSFT,Neutral Watchlist,53.80,50.00,73.35,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:1.00
+TEAM,Neutral Watchlist,53.65,50.00,67.13,0.00,Technology,,,,,fund:accruals:1.00; fund:sector_value:0.90
+T,Neutral Watchlist,53.45,50.00,65.57,0.00,Communication Services,,,,,fund:accruals:1.00; fund:sector_value:0.77
+GOOG,Neutral Watchlist,53.29,77.67,72.65,16.67,Communication Services,1.2484775691374888,69.67863242888178,0.2789278090170452,Earnings in 5d,tech:trend:1.00; tech:breakout:1.00; fund:margin:1.00; fund:accruals:1.00
+HPQ,Neutral Watchlist,52.90,50.00,59.30,0.00,Technology,,,,,fund:accruals:1.00; fund:sector_value:0.95
+RBLX,Neutral Watchlist,52.84,50.00,68.08,0.00,Communication Services,,,,,fund:sector_value:1.00; fund:accruals:1.00
+DLTR,Neutral Watchlist,52.84,50.00,66.70,0.00,Consumer Defensive,,,,,fund:accruals:1.00; fund:growth:0.76
+ULTA,Neutral Watchlist,52.63,50.00,71.80,0.00,Consumer Cyclical,,,,,fund:accruals:1.00; fund:growth:0.79
+BAC,Neutral Watchlist,52.53,50.00,61.92,0.00,,,,,,fund:accruals:0.95; fund:sector_value:0.67
+MRVL,Neutral Watchlist,52.48,50.00,60.89,0.00,Technology,,,,,fund:margin:1.00; fund:leverage:0.89
+AMZN,Neutral Watchlist,52.37,50.00,67.62,0.00,Consumer Cyclical,,,,,fund:accruals:1.00; fund:growth:0.88
+SNDK,Neutral Watchlist,52.30,50.00,62.99,0.00,Technology,,,,,fund:accruals:1.00; fund:sector_value:0.93
+WDC,Neutral Watchlist,52.22,50.00,69.19,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:0.88
+BLK,Neutral Watchlist,52.22,50.00,70.62,0.00,Financial Services,,,,,fund:margin:0.98; fund:leverage:0.92
+MOS,Neutral Watchlist,52.22,50.00,66.34,0.00,Basic Materials,,,,,fund:accruals:1.00; fund:sector_value:0.92
+GIS,Neutral Watchlist,52.15,50.00,64.70,0.00,Consumer Defensive,,,,,fund:accruals:1.00; fund:sector_value:0.94
+WFC,Neutral Watchlist,51.31,50.00,63.73,0.00,Financial Services,,,,,fund:margin:1.00; fund:accruals:0.81
+BK,Neutral Watchlist,51.29,50.00,63.69,0.00,Financial Services,,,,,fund:margin:1.00; fund:accruals:1.00
+TROW,Neutral Watchlist,50.86,50.00,61.03,0.00,Financial Services,,,,,fund:margin:1.00; fund:sector_value:0.95
+JPM,Neutral Watchlist,50.70,50.00,61.27,0.00,Financial Services,,,,,fund:margin:1.00; fund:sector_value:0.67
+AIG,Neutral Watchlist,50.32,50.00,60.91,0.00,Financial Services,,,,,fund:accruals:1.00; fund:leverage:0.92
+TGT,Neutral Watchlist,50.18,50.00,60.51,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.60
+VRTX,Neutral Watchlist,50.16,50.00,64.75,0.00,Healthcare,,,,,fund:margin:1.00; fund:leverage:0.96
+VZ,Neutral Watchlist,50.11,50.00,54.59,0.00,Communication Services,,,,,fund:accruals:1.00; fund:sector_value:0.69
+AES,Neutral Watchlist,50.11,50.00,54.61,0.00,Utilities,,,,,fund:accruals:1.00; fund:sector_value:0.87
+PCG,Neutral Watchlist,50.07,50.00,55.92,0.00,Utilities,,,,,fund:accruals:1.00; fund:sector_value:0.80
+SLB,Neutral Watchlist,50.05,50.00,63.68,0.00,Energy,,,,,fund:accruals:1.00; fund:leverage:0.85
+DXCM,Neutral Watchlist,49.71,50.00,66.32,0.00,Healthcare,,,,,fund:accruals:1.00; fund:leverage:0.83
+IQV,Neutral Watchlist,49.71,50.00,59.16,0.00,Healthcare,,,,,fund:accruals:1.00; fund:sector_value:0.65
+DG,Neutral Watchlist,49.70,50.00,59.15,0.00,Consumer Defensive,,,,,fund:accruals:1.00; fund:sector_value:0.65
+UNP,Neutral Watchlist,49.60,50.00,66.01,0.00,Industrials,,,,,fund:margin:1.00; fund:accruals:1.00
+RIVN,Neutral Watchlist,49.52,50.00,54.35,0.00,Consumer Cyclical,,,,,fund:sector_value:1.00; fund:accruals:1.00
+LIN,Neutral Watchlist,49.43,74.06,64.12,12.75,Basic Materials,0.0634968063377223,60.477237466114815,0.20194207331313682,Earnings in 6d,tech:trend:1.00; tech:breakout:1.00; fund:accruals:1.00; fund:margin:0.84
+MPC,Neutral Watchlist,49.41,50.00,56.89,0.00,Energy,,,,,fund:accruals:1.00; fund:sector_value:0.58
+ILMN,Neutral Watchlist,49.26,50.00,62.16,0.00,Healthcare,,,,,fund:accruals:1.00; fund:margin:0.82
+POET,Neutral Watchlist,49.24,50.00,56.31,0.00,Technology,,,,,fund:accruals:1.00; fund:growth:0.95
+QCOM,Neutral Watchlist,49.20,50.00,57.30,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.79
+MTCH,Neutral Watchlist,49.17,75.85,58.03,15.86,Communication Services,1.0669789588672118,70.8373940625193,0.3823192867294503,,tech:trend:1.00; tech:breakout:1.00; fund:accruals:1.00; fund:margin:0.75
+NSC,Neutral Watchlist,49.09,78.91,64.60,15.92,Industrials,0.4174111974753703,73.11816583813692,0.24167084843046985,,tech:trend:1.00; tech:volatility:0.98; fund:accruals:1.00; fund:margin:0.95
+ENB.TO,Neutral Watchlist,49.04,50.00,66.01,0.00,Energy,,,,,fund:accruals:1.00; fund:growth:0.83
+AMAT,Neutral Watchlist,48.99,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+NEE,Neutral Watchlist,48.95,50.00,61.30,0.00,Utilities,,,,,fund:accruals:1.00; fund:margin:1.00
+MDLZ,Neutral Watchlist,48.81,50.00,62.32,0.00,Consumer Defensive,,,,,fund:accruals:1.00; fund:growth:0.88
+MFC.TO,Neutral Watchlist,48.67,50.00,50.84,0.00,Financial Services,,,,,fund:accruals:1.00; fund:leverage:0.84
+UNH,Neutral Watchlist,48.67,50.00,59.98,0.00,Healthcare,,,,,fund:accruals:1.00; fund:growth:0.74
+MS,Neutral Watchlist,48.51,50.00,55.73,0.00,Financial Services,,,,,fund:margin:0.99; fund:accruals:0.76
+NFLX,Neutral Watchlist,48.34,50.00,68.91,0.00,Communication Services,,,,,fund:margin:1.00; fund:accruals:0.85
+IBM,Neutral Watchlist,48.26,50.00,61.02,0.00,Technology,,,,,fund:accruals:1.00; fund:sector_value:0.80
+PG,Neutral Watchlist,48.18,50.00,61.95,0.00,Consumer Defensive,,,,,fund:accruals:1.00; fund:margin:0.81
+REGN,Neutral Watchlist,48.12,50.00,58.91,0.00,Healthcare,,,,,fund:margin:1.00; fund:accruals:1.00
+ASML,Neutral Watchlist,48.07,50.00,64.24,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:1.00
+ZS,Neutral Watchlist,48.04,50.00,61.50,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.72
+AA,Neutral Watchlist,48.03,50.00,57.23,0.00,Basic Materials,,,,,fund:accruals:1.00; fund:leverage:0.88
+TSCO,Neutral Watchlist,47.94,50.00,58.40,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.53
+GS,Neutral Watchlist,47.85,50.00,54.58,0.00,,,,,,fund:accruals:0.66; fund:sector_value:0.57
+XEL,Neutral Watchlist,47.81,50.00,58.02,0.00,Utilities,,,,,fund:accruals:1.00; fund:margin:0.63
+ED,Neutral Watchlist,47.74,50.00,57.84,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.51
+GILD,Neutral Watchlist,47.70,50.00,57.72,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.51
+DOCN,Neutral Watchlist,47.67,50.00,63.37,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:1.00
+MLM,Neutral Watchlist,47.67,50.00,63.33,0.00,Basic Materials,,,,,fund:accruals:1.00; fund:leverage:0.80
+BMY,Neutral Watchlist,47.67,50.00,56.20,0.00,Healthcare,,,,,fund:accruals:1.00; fund:sector_value:0.83
+MPWR,Neutral Watchlist,47.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+ADI,Neutral Watchlist,47.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+SWKS,Neutral Watchlist,47.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+DIS,Neutral Watchlist,47.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+TTWO,Neutral Watchlist,47.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+PRU,Neutral Watchlist,47.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+EQT,Neutral Watchlist,47.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+KMI,Neutral Watchlist,47.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+SCCO,Neutral Watchlist,47.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+TECK,Neutral Watchlist,47.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+NVDA,Neutral Watchlist,47.57,50.00,53.69,0.00,Technology,,,,,fund:margin:1.00; fund:growth:0.88
+NEM,Neutral Watchlist,47.57,50.00,82.91,0.00,Basic Materials,,,,,fund:margin:1.00; fund:accruals:1.00
+APD,Neutral Watchlist,47.23,50.00,56.38,0.00,,,,,,fund:accruals:1.00; fund:growth:0.50
+CSX,Neutral Watchlist,47.21,50.00,59.18,0.00,Industrials,,,,,fund:accruals:1.00; fund:margin:0.85
+MAR,Neutral Watchlist,47.06,50.00,58.75,0.00,Consumer Cyclical,,,,,fund:margin:1.00; fund:accruals:1.00
+EW,Neutral Watchlist,47.06,78.05,57.50,13.99,,0.8319191348519123,58.67250394437751,0.29789629971575327,,tech:breakout:1.00; tech:volatility:0.90; fund:accruals:1.00; fund:sector_value:0.50
+OLED,Neutral Watchlist,46.99,50.00,55.68,0.00,,,,,,fund:accruals:0.84; fund:sector_value:0.52
+EMR,Neutral Watchlist,46.98,50.00,58.52,0.00,Industrials,,,,,fund:accruals:1.00; fund:leverage:0.77
+AEM,Neutral Watchlist,46.98,50.00,55.66,0.00,,,,,,fund:accruals:1.00; fund:growth:0.50
+PEP,Neutral Watchlist,46.69,50.00,54.83,0.00,Consumer Defensive,,,,,fund:accruals:1.00; fund:growth:0.71
+BIIB,Neutral Watchlist,46.68,50.00,57.65,0.00,Healthcare,,,,,fund:accruals:1.00; fund:leverage:0.88
+CMI,Neutral Watchlist,46.54,50.00,57.25,0.00,Industrials,,,,,fund:accruals:1.00; fund:leverage:0.80
+ICE,Neutral Watchlist,46.52,50.00,54.35,0.00,Financial Services,,,,,fund:margin:1.00; fund:accruals:1.00
+CRM,Neutral Watchlist,46.49,50.00,69.18,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.90
+TXN,Neutral Watchlist,46.38,81.92,56.63,18.42,Technology,0.9569175873457225,83.60593009520699,0.4970503281410747,Recent gap 10.2%,tech:trend:1.00; tech:breakout:0.93; fund:margin:1.00; fund:accruals:1.00
+OKLO,Neutral Watchlist,46.10,63.41,74.51,23.82,Utilities,3.7675706240724836,63.82273563639538,0.953540167156997,High beta (3.77); Recent gap 7.3%; High vol regime (95%),tech:breakout:0.79; tech:trend:0.75; fund:sector_value:1.00; fund:accruals:1.00
+EXC,Neutral Watchlist,46.02,50.00,51.48,0.00,Utilities,,,,,fund:accruals:1.00; fund:sector_value:0.73
+TJX,Neutral Watchlist,45.92,50.00,58.35,0.00,Consumer Cyclical,,,,,fund:accruals:1.00; fund:growth:0.67
+STZ,Neutral Watchlist,45.80,50.00,50.87,0.00,Consumer Defensive,,,,,fund:margin:0.78; fund:sector_value:0.76
+DVN,Neutral Watchlist,45.74,57.11,65.02,12.52,Energy,-0.6936868706797217,53.91095954437002,0.3149708525386889,,tech:trend:1.00; tech:volatility:0.87; fund:accruals:1.00; fund:sector_value:0.83
+FE,Neutral Watchlist,45.68,50.00,51.93,0.00,Utilities,,,,,fund:accruals:1.00; fund:growth:0.79
+SNPS,Neutral Watchlist,45.63,80.46,65.93,19.97,Technology,1.8609301119499042,70.69620303383044,0.5126961857816481,High beta (1.86),tech:trend:1.00; tech:breakout:1.00; fund:accruals:1.00; fund:leverage:0.88
+WDAY,Neutral Watchlist,45.63,50.00,54.92,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.84
+COHR,Neutral Watchlist,45.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+OXY,Neutral Watchlist,45.62,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+STLD,Neutral Watchlist,45.49,73.34,67.87,17.60,Basic Materials,1.2050285075429172,79.21145551924329,0.40126924001403996,,tech:trend:1.00; tech:breakout:0.97; fund:accruals:1.00; fund:leverage:0.84
+TRGP,Neutral Watchlist,45.47,50.00,51.33,0.00,,,,,,fund:accruals:1.00; fund:growth:0.50
+NUE,Neutral Watchlist,45.44,50.00,51.26,0.00,,,,,,fund:accruals:1.00; fund:growth:0.50
+COST,Neutral Watchlist,45.14,65.20,56.27,12.97,Consumer Defensive,0.03445140472689584,55.41433828636992,0.19248691874687052,,tech:trend:1.00; tech:volatility:0.89; fund:accruals:1.00; fund:growth:0.94
+COST,Neutral Watchlist,45.14,65.20,56.27,12.97,Consumer Defensive,0.03445140472689584,55.41433828636992,0.19248691874687052,,tech:trend:1.00; tech:volatility:0.89; fund:accruals:1.00; fund:growth:0.94
+HLT,Neutral Watchlist,45.04,50.00,55.83,0.00,Consumer Cyclical,,,,,fund:margin:1.00; fund:accruals:1.00
+AAPL,Neutral Watchlist,45.03,66.56,65.23,18.07,Technology,0.935083656213487,58.6732243897388,0.26246554088363566,Earnings in 6d,tech:trend:1.00; tech:volatility:0.97; fund:margin:1.00; fund:accruals:0.99
+PARA,Neutral Watchlist,45.00,50.00,50.00,0.00,,,,,,fund:sector_value:0.50; fund:growth:0.50
+PXD,Neutral Watchlist,45.00,50.00,50.00,0.00,,,,,,fund:sector_value:0.50; fund:growth:0.50
+MRO,Neutral Watchlist,45.00,50.00,50.00,0.00,,,,,,fund:sector_value:0.50; fund:growth:0.50
+HES,Neutral Watchlist,45.00,50.00,50.00,0.00,,,,,,fund:sector_value:0.50; fund:growth:0.50
+CHK,Neutral Watchlist,45.00,50.00,50.00,0.00,,,,,,fund:sector_value:0.50; fund:growth:0.50
+X,Neutral Watchlist,45.00,50.00,50.00,0.00,,,,,,fund:sector_value:0.50; fund:growth:0.50
+ETN,Bearish Setup,44.93,78.03,67.05,18.45,Industrials,1.2788693871951486,73.1686350252297,0.3576846196706184,Earnings in 10d,tech:trend:1.00; tech:breakout:0.95; fund:accruals:1.00; fund:growth:0.82
+F,Bearish Setup,44.78,50.00,43.65,0.00,Consumer Cyclical,,,,,fund:accruals:1.00; fund:sector_value:0.88
+CF,Bearish Setup,44.61,37.64,91.26,13.11,Basic Materials,-1.656511822547158,50.01140272420031,0.5975081569527028,,tech:trend:0.75; tech:breakout:0.36; fund:sector_value:1.00; fund:accruals:1.00
+AVGO,Bearish Setup,44.42,75.59,62.78,21.58,Technology,1.917738441346969,77.87402214374215,0.42263936225614757,High beta (1.92),tech:trend:1.00; tech:breakout:0.95; fund:margin:1.00; fund:accruals:1.00
+WEC,Bearish Setup,44.42,50.00,51.19,0.00,Utilities,,,,,fund:accruals:1.00; fund:margin:0.70
+BA,Bearish Setup,44.27,50.00,41.18,0.00,Industrials,,,,,fund:accruals:0.93; fund:growth:0.86
+KO,Bearish Setup,44.26,50.00,50.74,0.00,Consumer Defensive,,,,,fund:margin:1.00; fund:leverage:0.53
+RGTI,Bearish Setup,43.98,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+RTX,Bearish Setup,43.89,50.00,62.28,0.00,Industrials,,,,,fund:accruals:1.00; fund:leverage:0.81
+URA,Bearish Setup,43.85,50.00,50.00,0.00,,,,,,fund:sector_value:0.50; fund:growth:0.50
+SO,Bearish Setup,43.73,50.00,49.24,0.00,Utilities,,,,,fund:accruals:1.00; fund:margin:0.66
+ORLY,Bearish Setup,43.63,50.00,48.95,0.00,,,,,,fund:accruals:1.00; fund:growth:0.50
+ALNY,Bearish Setup,43.43,50.00,46.94,0.00,Healthcare,,,,,fund:accruals:1.00; fund:growth:0.96
+SOFI,Bearish Setup,43.36,50.00,51.02,0.00,Financial Services,,,,,fund:growth:0.95; fund:leverage:0.94
+HON,Bearish Setup,43.30,50.00,48.00,0.00,Industrials,,,,,fund:accruals:1.00; fund:margin:0.59
+DELL,Bearish Setup,43.12,73.55,54.15,18.43,,1.3574328594041158,73.07201061360908,0.700466414578062,High beta (1.36); High vol regime (70%),tech:trend:1.00; tech:breakout:0.97; fund:accruals:1.00; fund:growth:0.50
+PM,Bearish Setup,43.09,47.45,72.21,12.86,Consumer Defensive,0.34669355013063413,51.01957140672516,0.319458768411447,,tech:volatility:0.86; tech:momentum:0.70; fund:margin:1.00; fund:accruals:1.00
+PINS,Bearish Setup,42.99,50.00,42.82,0.00,Communication Services,,,,,fund:accruals:1.00; fund:growth:0.54
+EBAY,Bearish Setup,42.71,68.58,71.17,19.92,Consumer Cyclical,0.9835164840286881,56.65902700248254,0.3809511830479098,Earnings in 5d,tech:trend:1.00; tech:volatility:0.74; fund:accruals:0.96; fund:growth:0.92
+MET,Bearish Setup,42.66,72.19,61.73,21.65,Financial Services,1.0742316814990704,63.983452756543,0.2800325678599087,High leverage (D/E 2.3),tech:trend:1.00; tech:volatility:0.94; fund:accruals:1.00; fund:growth:0.90
+DDOG,Bearish Setup,42.64,50.00,49.18,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.89
+SMCI,Bearish Setup,42.29,50.00,57.86,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.51
+C,Bearish Setup,42.23,64.47,65.55,19.17,Financial Services,1.7493945117398955,61.05188103408118,0.37252327231902804,High beta (1.75),tech:trend:1.00; tech:volatility:0.76; fund:margin:0.85; fund:growth:0.71
+ECL,Bearish Setup,42.10,50.00,44.57,0.00,,,,,,fund:accruals:1.00; fund:growth:0.50
+HUBS,Bearish Setup,41.85,50.00,44.81,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.96
+GD,Bearish Setup,41.59,17.55,72.67,13.45,Industrials,0.45847956734860823,25.451105165208492,0.22385056332572703,Earnings in 4d,tech:volatility:0.95; tech:momentum:0.28; fund:accruals:1.00; fund:leverage:0.87
+KULR,Bearish Setup,41.51,50.00,41.55,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.60
+JCI,Bearish Setup,41.36,50.00,48.18,0.00,Industrials,,,,,fund:leverage:0.76; fund:margin:0.64
+HD,Bearish Setup,41.35,50.00,42.42,0.00,Consumer Cyclical,,,,,fund:accruals:1.00; fund:sector_value:0.58
+CAT,Bearish Setup,41.24,71.55,59.34,22.61,Industrials,1.6890993247418478,70.3713959221077,0.3939360762067291,High beta (1.69); High leverage (D/E 2.1); Earnings in 5d,tech:trend:1.00; tech:breakout:0.92; fund:accruals:1.00; fund:growth:0.89
+COIN,Bearish Setup,41.07,50.00,43.05,0.00,Financial Services,,,,,fund:accruals:1.00; fund:leverage:0.82
+LLY,Bearish Setup,41.02,50.00,58.59,0.00,Healthcare,,,,,fund:margin:1.00; fund:growth:0.87
+SHW,Bearish Setup,40.97,50.00,44.20,0.00,Basic Materials,,,,,fund:accruals:1.00; fund:margin:0.53
+PANW,Bearish Setup,40.95,61.22,57.50,14.87,,0.8914744604022103,60.34272930932117,0.4799204707814644,,tech:breakout:0.93; tech:trend:0.75; fund:accruals:1.00; fund:sector_value:0.50
+FANG,Bearish Setup,40.66,50.00,43.30,0.00,Energy,,,,,fund:accruals:1.00; fund:leverage:0.89
+WMT,Bearish Setup,40.64,50.00,46.11,0.00,Consumer Defensive,,,,,fund:accruals:1.00; fund:leverage:0.79
+SRE,Bearish Setup,40.59,50.00,38.82,0.00,Utilities,,,,,fund:accruals:1.00; fund:leverage:0.72
+AMD,Bearish Setup,40.41,88.60,47.31,24.80,Technology,2.3555296740744613,88.7921372048376,0.7120303611708103,High beta (2.36); High leverage (D/E 6.4); Recent gap 10.3%; High vol regime (71%),tech:trend:1.00; tech:breakout:1.00; fund:accruals:1.00; fund:growth:0.76
+AMP,Bearish Setup,40.40,56.82,70.23,16.93,Financial Services,1.0344198830159572,55.30022039428712,0.319593607115876,,tech:volatility:0.86; tech:breakout:0.83; fund:accruals:1.00; fund:leverage:0.81
+AZO,Bearish Setup,40.14,60.26,60.61,14.22,Consumer Cyclical,0.6634792955836302,55.06147507783985,0.3006403564602633,,tech:volatility:0.90; tech:breakout:0.84; fund:accruals:1.00; fund:growth:0.62
+LSCC,Bearish Setup,40.04,79.47,57.50,21.79,,2.666207222739098,72.41840934790068,0.6812921765849829,High beta (2.67); Recent gap 5.9%; High vol regime (68%),tech:trend:1.00; tech:breakout:1.00; fund:accruals:1.00; fund:sector_value:0.50
+PCAR,Bearish Setup,39.98,70.57,52.99,17.38,Industrials,0.9593267541651728,60.645424055206306,0.258615719542932,Earnings in 3d,tech:trend:1.00; tech:volatility:0.98; fund:accruals:1.00; fund:leverage:0.73
+STX,Bearish Setup,39.87,50.00,39.64,0.00,Technology,,,,,fund:margin:0.82; fund:accruals:0.52
+ANET,Bearish Setup,39.84,72.05,57.50,20.85,,2.270473848348149,75.27019745940069,0.5692501688478233,High beta (2.27),tech:trend:1.00; tech:breakout:1.00; fund:accruals:1.00; fund:sector_value:0.50
+FLY,Bearish Setup,39.73,41.01,81.78,23.63,Industrials,3.2832693768517336,52.66169165120138,1.0950544526971207,High beta (3.28); High vol regime (110%); Earnings in 10d,tech:trend:0.67; tech:breakout:0.55; fund:accruals:1.00; fund:sector_value:0.97
+VMC,Bearish Setup,39.70,64.33,57.50,15.81,,0.9708448835964727,55.87150315614424,0.3278482064067107,,tech:trend:1.00; tech:volatility:0.84; fund:accruals:1.00; fund:sector_value:0.50
+OPTT,Bearish Setup,39.56,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+MAS,Bearish Setup,39.51,78.30,59.38,24.34,Industrials,1.1542110667378247,72.72862783003619,0.4271109230072456,High leverage (D/E 122.3); Recent gap 11.1%,tech:trend:1.00; tech:breakout:0.91; fund:accruals:1.00; fund:sector_value:0.83
+EA,Bearish Setup,39.48,50.00,39.95,0.00,Communication Services,,,,,fund:accruals:1.00; fund:leverage:0.88
+CVX,Bearish Setup,39.43,50.00,48.36,0.00,Energy,,,,,fund:accruals:1.00; fund:leverage:0.92
+FCX,Bearish Setup,39.33,50.00,44.63,0.00,Basic Materials,,,,,fund:accruals:1.00; fund:leverage:0.89
+INTC,Bearish Setup,39.25,89.06,41.32,22.31,Technology,2.4464602416251666,81.33718334702537,0.7489693884781441,High beta (2.45); Recent gap 23.0%; High vol regime (75%),tech:trend:1.00; tech:breakout:1.00; fund:accruals:1.00; fund:leverage:0.88
+AAL,Bearish Setup,39.17,50.00,39.06,0.00,Industrials,,,,,fund:accruals:1.00; fund:leverage:0.50
+GNRC,Bearish Setup,39.14,50.00,37.55,0.00,Industrials,,,,,fund:accruals:1.00; fund:leverage:0.83
+ROK,Bearish Setup,39.01,69.20,57.50,17.18,,1.391998382225424,56.47068644481998,0.34743927153215204,High beta (1.39); Earnings in 10d,tech:trend:1.00; tech:volatility:0.81; fund:accruals:1.00; fund:sector_value:0.50
+WMB,Bearish Setup,38.82,53.50,57.50,10.73,,0.019238225194132645,50.80595311892472,0.19451886293504445,,tech:trend:1.00; tech:volatility:0.89; fund:accruals:1.00; fund:sector_value:0.50
+CDNS,Bearish Setup,38.48,75.75,48.91,19.90,Technology,1.7143862330113813,65.06728234414942,0.5037567400933035,High beta (1.71); Earnings in 3d,tech:trend:1.00; tech:breakout:0.97; fund:accruals:1.00; fund:margin:0.86
+NET,Bearish Setup,38.33,50.00,39.54,0.00,Technology,,,,,fund:accruals:1.00; fund:growth:0.74
+LTRX,Bearish Setup,38.21,62.63,54.12,22.10,Technology,2.503146075696675,63.9862465691767,0.7226553939913228,High beta (2.50); High vol regime (72%),tech:trend:1.00; tech:breakout:0.85; fund:accruals:1.00; fund:leverage:0.92
+PYPL,Bearish Setup,37.81,55.04,57.50,17.78,,1.2767673968593602,62.3538817893418,0.5537605222927152,,tech:breakout:0.80; tech:trend:0.75; fund:accruals:1.00; fund:sector_value:0.50
+PYPL,Bearish Setup,37.81,55.04,57.50,17.78,,1.2767673968593602,62.3538817893418,0.5537605222927152,,tech:breakout:0.80; tech:trend:0.75; fund:accruals:1.00; fund:sector_value:0.50
+ADBE,Bearish Setup,37.77,40.36,72.94,16.55,Technology,0.6029859490871474,49.10741030636926,0.4250778113764502,,tech:volatility:0.65; tech:breakout:0.61; fund:margin:1.00; fund:accruals:1.00
+ADBE,Bearish Setup,37.77,40.36,72.94,16.55,Technology,0.6029859490871474,49.10741030636926,0.4250778113764502,,tech:volatility:0.65; tech:breakout:0.61; fund:margin:1.00; fund:accruals:1.00
+D,Bearish Setup,37.68,52.41,71.93,15.32,Utilities,-0.05445290775716303,51.356103051235195,0.18554452112754374,Earnings in 6d,tech:trend:1.00; tech:volatility:0.87; fund:accruals:1.00; fund:margin:0.77
+V,Bearish Setup,37.55,30.54,59.65,15.07,Financial Services,0.6644619440337555,49.326838128142924,0.22877572680328204,Earnings in 4d,tech:volatility:0.96; tech:breakout:0.60; fund:margin:1.00; fund:accruals:1.00
+PH,Bearish Setup,37.52,63.01,64.11,17.57,Industrials,1.052054878751672,55.38444901515498,0.30154489169850185,Earnings in 5d,tech:trend:1.00; tech:volatility:0.90; fund:accruals:1.00; fund:leverage:0.77
+SHOP,Bearish Setup,37.47,50.00,52.46,0.00,Technology,,,,,fund:accruals:1.00; fund:growth:0.71
+AFRM,Bearish Setup,37.43,65.06,57.50,21.71,,2.4316679497625064,66.09522995195891,0.6633960438755614,High beta (2.43); High vol regime (66%),tech:trend:1.00; tech:breakout:0.82; fund:accruals:1.00; fund:sector_value:0.50
+AFRM,Bearish Setup,37.43,65.06,57.50,21.71,,2.4316679497625064,66.09522995195891,0.6633960438755614,High beta (2.43); High vol regime (66%),tech:trend:1.00; tech:breakout:0.82; fund:accruals:1.00; fund:sector_value:0.50
+SBUX,Bearish Setup,37.40,66.76,40.77,15.23,Consumer Cyclical,1.0563979195247186,57.26570363746668,0.30532635655897533,Earnings in 4d,tech:trend:1.00; tech:volatility:0.89; fund:accruals:1.00; fund:leverage:0.50
+XOM,Bearish Setup,37.27,31.51,58.92,10.81,Energy,-0.5889882692721979,40.655276351639365,0.301919133318781,Earnings in 6d,tech:volatility:0.90; tech:trend:0.50; fund:accruals:1.00; fund:leverage:0.94
+AEP,Bearish Setup,36.99,58.43,61.47,15.66,Utilities,-0.02223225450904388,57.01672518307302,0.18461489385149235,Earnings in 10d,tech:trend:1.00; tech:volatility:0.87; fund:accruals:1.00; fund:margin:0.71
+CRWD,Bearish Setup,36.47,60.38,49.74,17.08,Technology,1.1813178676695248,59.707512256947204,0.5883472647587756,,tech:trend:1.00; tech:breakout:0.84; fund:accruals:1.00; fund:leverage:0.94
+AXP,Bearish Setup,36.20,30.17,56.97,15.19,,1.0887518802261655,47.488500433380615,0.3223957832068657,,tech:volatility:0.85; tech:breakout:0.49; fund:accruals:1.00; fund:growth:0.50
+INTU,Bearish Setup,35.98,27.65,72.75,15.27,Technology,0.6390721105123498,46.31482795666048,0.5625781367054479,Recent gap 5.8%,tech:momentum:0.53; tech:breakout:0.53; fund:accruals:1.00; fund:margin:0.89
+EOG,Bearish Setup,35.94,42.36,61.49,10.38,,-0.7383794537720755,47.23194178579216,0.30348267446623106,,tech:volatility:0.89; tech:trend:0.75; fund:accruals:1.00; fund:sector_value:0.63
+MRNA,Bearish Setup,35.82,37.57,59.03,19.61,Healthcare,1.7761515112748893,46.31352576325733,0.6140120814253747,High beta (1.78); High vol regime (61%); Earnings in 6d,tech:trend:0.75; tech:breakout:0.41; fund:accruals:1.00; fund:sector_value:0.96
+SQ,Bearish Setup,35.60,78.90,50.00,21.01,,2.2259949316054044,84.40623155601534,0.536484688931338,High beta (2.23),tech:trend:1.00; tech:breakout:1.00; fund:sector_value:0.50; fund:growth:0.50
+SQ,Bearish Setup,35.60,78.90,50.00,21.01,,2.2259949316054044,84.40623155601534,0.536484688931338,High beta (2.23),tech:trend:1.00; tech:breakout:1.00; fund:sector_value:0.50; fund:growth:0.50
+ISRG,Bearish Setup,35.60,56.90,62.07,15.42,Healthcare,1.1421968141831738,55.180346418629085,0.29351132341198816,,tech:volatility:0.91; tech:breakout:0.75; fund:margin:1.00; fund:accruals:1.00
+SMR,Bearish Setup,35.39,50.00,41.91,0.00,Industrials,,,,,fund:sector_value:0.93; fund:leverage:0.50
+LNG,Bearish Setup,35.38,38.73,85.31,17.78,Energy,-0.7748199782066509,44.778736857610326,0.3526281270058417,High leverage (D/E 2.0),tech:volatility:0.80; tech:trend:0.75; fund:margin:1.00; fund:accruals:1.00
+ROL,Bearish Setup,35.30,57.90,58.43,15.00,Consumer Cyclical,0.4892553500766717,58.78384811648262,0.3038300342108463,,tech:volatility:0.89; tech:breakout:0.83; fund:accruals:1.00; fund:leverage:0.75
+ORCL,Bearish Setup,34.96,56.53,60.65,24.40,Technology,1.8590344768979905,59.97009407736308,0.6002390957146544,High beta (1.86); High leverage (D/E 4.2); High vol regime (60%),tech:trend:0.75; tech:breakout:0.73; fund:margin:1.00; fund:accruals:1.00
+ETSY,Bearish Setup,34.84,67.98,45.74,17.06,Consumer Cyclical,1.2988945654869484,68.78838183010998,0.5582726264275186,Earnings in 4d,tech:trend:1.00; tech:breakout:0.86; fund:accruals:1.00; fund:leverage:0.50
+OKTA,Bearish Setup,34.40,50.00,36.79,0.00,Technology,,,,,fund:accruals:1.00; fund:margin:0.44
+ALLE,Bearish Setup,34.12,47.79,57.62,12.33,,0.48590825113095193,51.21184609567589,0.29902330059519083,Earnings in 3d,tech:volatility:0.90; tech:breakout:0.78; fund:accruals:1.00; fund:sector_value:0.50
+LUNR,Bearish Setup,33.89,50.00,22.79,0.00,Industrials,,,,,fund:accruals:1.00; fund:leverage:0.39
+BYD,Bearish Setup,33.42,49.72,61.68,17.51,Consumer Cyclical,0.7673661313408761,46.127812333313116,0.3198764795563671,Recent gap 7.4%,tech:volume:1.00; tech:volatility:0.86; fund:margin:1.00; fund:sector_value:0.92
+YETI,Bearish Setup,31.94,54.82,57.75,18.42,,1.5891040489174604,55.15494464668135,0.4035178685958787,High beta (1.59),tech:trend:0.75; tech:volatility:0.69; fund:accruals:1.00; fund:sector_value:0.51
+SJM,Bearish Setup,31.88,38.14,65.49,15.02,Consumer Defensive,-0.06485409067363695,46.52826503191207,0.28881141556083595,,tech:volatility:0.92; tech:breakout:0.85; fund:accruals:1.00; fund:sector_value:0.88
+ROKU,Bearish Setup,31.69,65.35,50.14,20.30,Communication Services,2.011775591103862,64.85691777135128,0.5281333287614203,High beta (2.01); Earnings in 6d,tech:trend:1.00; tech:breakout:0.86; fund:accruals:1.00; fund:leverage:0.93
+PSX,Bearish Setup,31.51,35.35,65.18,12.75,Energy,-0.4268743130592283,45.171595422555704,0.3289324119842182,Earnings in 4d,tech:volatility:0.84; tech:trend:0.50; fund:accruals:1.00; fund:leverage:0.76
+MA,Bearish Setup,31.50,28.45,49.71,13.25,,0.6712238045600235,48.073900303502306,0.2578225541752132,Earnings in 5d,tech:volatility:0.98; tech:breakout:0.53; fund:accruals:1.00; fund:growth:0.50
+WPM,Bearish Setup,31.10,45.94,72.46,19.03,Basic Materials,1.5935531884669116,49.564624317927034,0.6033719468552222,High beta (1.59); High vol regime (60%),tech:trend:0.75; tech:breakout:0.61; fund:margin:1.00; fund:accruals:1.00
+BSX,Bearish Setup,30.00,22.72,66.53,13.82,Healthcare,0.27876879026770207,43.47877000733962,0.5208701580638424,Recent gap 5.0%,tech:momentum:0.46; tech:volatility:0.46; fund:accruals:1.00; fund:leverage:0.84
+NKE,High Risk / Avoid,29.95,22.64,49.70,16.17,Consumer Cyclical,0.6357532627449057,35.19633094491678,0.4308320268635052,,tech:volatility:0.64; tech:momentum:0.47; fund:accruals:1.00; fund:leverage:0.74
+ABBV,High Risk / Avoid,29.94,13.26,45.19,11.11,Healthcare,0.25280729593974577,34.972411320818495,0.25496555030112156,Earnings in 4d,tech:volatility:0.99; tech:volume:0.11; fund:accruals:1.00; fund:growth:0.57
+LOW,High Risk / Avoid,28.77,37.70,68.86,15.07,Consumer Cyclical,0.8663127412151224,50.03257106695302,0.2967529872716028,,tech:volatility:0.91; tech:breakout:0.59; fund:accruals:1.00; fund:growth:0.75
+CME,High Risk / Avoid,28.31,28.88,67.21,10.10,Financial Services,-0.23700117916266314,37.1674391944737,0.2218761749294729,,tech:volatility:0.94; tech:breakout:0.29; fund:margin:1.00; fund:accruals:1.00
+GDDY,High Risk / Avoid,27.93,34.46,55.56,23.80,Technology,0.29892668671218364,51.888588263391796,0.539015608594254,High leverage (D/E 18.0); Earnings in 6d,tech:breakout:0.66; tech:volatility:0.42; fund:accruals:1.00; fund:sector_value:0.88
+NOW,High Risk / Avoid,27.74,50.00,57.50,0.00,,,,,,fund:accruals:1.00; fund:sector_value:0.50
+U,High Risk / Avoid,27.30,46.45,58.08,21.22,,2.076898104816889,61.966639310099275,1.0583053409289673,High beta (2.08); High vol regime (106%),tech:breakout:0.90; tech:momentum:0.54; fund:accruals:1.00; fund:sector_value:0.52
+CMCSA,High Risk / Avoid,27.01,29.90,64.81,14.12,Communication Services,-0.1185034996103425,44.459607997951174,0.3734079525554429,,tech:volume:0.76; tech:volatility:0.75; fund:accruals:1.00; fund:sector_value:0.92
+VLO,High Risk / Avoid,26.24,44.82,44.65,12.04,Energy,-0.5938234812405061,50.29499861685841,0.4103475247225314,Earnings in 5d,tech:trend:0.75; tech:volatility:0.68; fund:accruals:1.00; fund:leverage:0.85
+LMT,High Risk / Avoid,26.06,24.13,58.64,21.39,Industrials,0.20826005046071522,18.614821534915936,0.3022477786444932,High leverage (D/E 3.4),tech:volatility:0.90; tech:volume:0.71; fund:accruals:1.00; fund:sector_value:0.72
+ASTS,High Risk / Avoid,25.69,12.95,82.22,23.93,Technology,3.174080822139523,41.27439936402742,1.0320726864302467,High beta (3.17); Recent gap 13.4%; High vol regime (103%),tech:trend:0.25; tech:breakout:0.16; fund:sector_value:1.00; fund:accruals:1.00
+PFE,High Risk / Avoid,25.11,37.31,58.94,15.04,Healthcare,0.41768550076197186,47.1523882210952,0.23496424533182309,Earnings in 10d,tech:volatility:0.97; tech:trend:0.50; fund:accruals:1.00; fund:leverage:0.74
+AKAM,High Risk / Avoid,24.95,20.40,49.00,13.60,,0.40453341968154366,42.070966661345274,0.6577763295810259,High vol regime (66%),tech:trend:0.25; tech:momentum:0.25; fund:accruals:1.00; fund:growth:0.50
+GM,High Risk / Avoid,24.35,60.00,40.11,21.69,Consumer Cyclical,1.299826288055241,51.54783153103832,0.3140065646073443,High leverage (D/E 2.1); Earnings in 3d,tech:trend:1.00; tech:volatility:0.87; fund:accruals:1.00; fund:sector_value:0.54
+GOLD,High Risk / Avoid,24.09,48.53,57.50,20.73,,2.1747167131426393,51.44715592689684,0.6266578122553988,High beta (2.17); High vol regime (63%),tech:trend:0.75; tech:breakout:0.71; fund:accruals:1.00; fund:sector_value:0.50
+MDB,High Risk / Avoid,22.90,28.57,52.39,23.30,Technology,1.9180241568593575,47.408733975856116,0.7515352410745143,High beta (1.92); High leverage (D/E 2.1); High vol regime (75%),tech:breakout:0.67; tech:momentum:0.40; fund:accruals:1.00; fund:growth:0.62
+SNAP,High Risk / Avoid,21.98,44.25,55.92,23.93,Communication Services,2.670156484365429,57.83576782416947,0.7189359146816543,High beta (2.67); High vol regime (72%),tech:breakout:0.78; tech:momentum:0.52; fund:accruals:1.00; fund:sector_value:0.85
+CRSP,High Risk / Avoid,21.25,30.79,61.96,20.37,Healthcare,1.8531923929514211,43.65277139696208,0.6502084582697535,High beta (1.85); High vol regime (65%),tech:breakout:0.41; tech:volume:0.39; fund:sector_value:1.00; fund:accruals:1.00
+WBD,High Risk / Avoid,21.19,25.10,57.50,12.74,,0.4587826945533243,43.479035254973496,0.1468624699956469,,tech:volatility:0.79; tech:breakout:0.32; fund:accruals:1.00; fund:sector_value:0.50
+TAP,High Risk / Avoid,20.78,19.49,58.38,12.37,Consumer Defensive,-0.3484716279609369,38.688103350551806,0.31070666179089074,Earnings in 5d,tech:volatility:0.88; tech:breakout:0.24; fund:sector_value:1.00; fund:accruals:1.00
+PEG,High Risk / Avoid,19.85,22.02,68.11,16.10,Utilities,0.16683808579551296,47.54123914078461,0.20941127503677265,Earnings in 10d,tech:volatility:0.92; tech:breakout:0.42; fund:accruals:1.00; fund:margin:0.74
+IR,High Risk / Avoid,19.26,35.27,56.79,18.52,Industrials,1.3776959186038447,48.4356236310692,0.3913683093789229,High beta (1.38); Earnings in 4d,tech:volatility:0.72; tech:breakout:0.59; fund:accruals:1.00; fund:leverage:0.83
+MDT,High Risk / Avoid,19.01,20.28,63.76,14.46,Healthcare,0.34095152726819444,36.244402936589694,0.20212547071648748,,tech:volatility:0.90; tech:momentum:0.30; fund:accruals:1.00; fund:leverage:0.81
+DUK,High Risk / Avoid,18.85,31.91,52.86,16.20,Utilities,-0.2729159501357176,43.949220240860996,0.15966833621163956,Earnings in 10d,tech:volatility:0.82; tech:trend:0.50; fund:accruals:1.00; fund:margin:0.69
+DE,High Risk / Avoid,18.47,29.50,40.71,22.98,Industrials,0.5055118575505355,42.58307081282745,0.38374492568114404,High leverage (D/E 3.8),tech:volatility:0.73; tech:trend:0.50; fund:accruals:1.00; fund:margin:0.51
+DE,High Risk / Avoid,18.47,29.50,40.71,22.98,Industrials,0.5055118575505355,42.58307081282745,0.38374492568114404,High leverage (D/E 3.8),tech:volatility:0.73; tech:trend:0.50; fund:accruals:1.00; fund:margin:0.51
+HOOD,High Risk / Avoid,17.91,41.99,56.54,22.97,,3.2098481019960348,57.28984501059405,0.7865219272531866,High beta (3.21); High vol regime (79%); Earnings in 4d,tech:breakout:0.72; tech:momentum:0.50; fund:accruals:0.94; fund:sector_value:0.50
+TSLA,High Risk / Avoid,17.89,30.20,39.03,18.57,Consumer Cyclical,1.6690851646888638,49.17783433703842,0.3952924491604854,High beta (1.67),tech:volatility:0.71; tech:breakout:0.55; fund:accruals:1.00; fund:leverage:0.94
+NVAX,High Risk / Avoid,17.44,15.67,72.72,19.63,Healthcare,1.9422490572756945,41.64236501830262,0.6695309811121811,High beta (1.94); High vol regime (67%),tech:breakout:0.35; tech:momentum:0.28; fund:margin:1.00; fund:sector_value:0.91
+HSY,High Risk / Avoid,17.40,17.04,57.50,10.10,,-0.12167996017252368,33.15568860504992,0.31189746855749223,Earnings in 5d,tech:volatility:0.88; tech:momentum:0.23; fund:accruals:1.00; fund:sector_value:0.50
+SCHW,High Risk / Avoid,16.47,13.18,67.12,16.27,Financial Services,0.8179530275133017,37.78362706709085,0.3222814239312818,,tech:volatility:0.85; tech:momentum:0.11; fund:margin:1.00; fund:accruals:1.00
+CENX,High Risk / Avoid,15.24,40.49,36.88,19.44,Basic Materials,1.3924407021432357,51.4961493369187,0.7178888847079237,High beta (1.39); High vol regime (72%),tech:trend:0.75; tech:breakout:0.63; fund:accruals:1.00; fund:leverage:0.79
+SYK,High Risk / Avoid,15.09,19.67,58.14,15.08,Healthcare,0.4978282906765006,38.85385864122747,0.2408561862657999,Earnings in 6d,tech:volatility:0.98; tech:breakout:0.25; fund:accruals:1.00; fund:leverage:0.76
+GE,High Risk / Avoid,14.75,23.51,70.01,20.68,Industrials,1.5571926824879851,42.00315638983668,0.39759511408776654,High beta (1.56),tech:volatility:0.70; tech:volume:0.34; fund:accruals:0.99; fund:growth:0.93
+TMUS,High Risk / Avoid,13.87,18.68,55.97,17.49,Communication Services,-0.5475521576468383,36.33924472317288,0.2874543828713166,High leverage (D/E 2.1); Earnings in 4d,tech:volatility:0.93; tech:volume:0.24; fund:accruals:1.00; fund:margin:0.58
+TMO,High Risk / Avoid,13.66,19.89,58.99,17.93,Healthcare,1.0527291147103983,37.05574828154288,0.33627625974905007,Recent gap 8.0%,tech:volatility:0.83; tech:volume:0.34; fund:accruals:1.00; fund:leverage:0.74
+W,High Risk / Avoid,13.64,29.98,57.29,21.90,Consumer Cyclical,2.682891215926282,52.91945714885969,0.6848408431892967,High beta (2.68); High vol regime (68%); Earnings in 5d,tech:breakout:0.60; tech:momentum:0.37; fund:accruals:1.00; fund:sector_value:0.67
+AMGN,High Risk / Avoid,13.12,33.48,53.21,23.92,Healthcare,0.6096954104658479,44.18900342359104,0.28606830840356573,High leverage (D/E 6.4); Earnings in 6d,tech:volatility:0.93; tech:breakout:0.46; fund:accruals:1.00; fund:margin:0.87
+GEHC,High Risk / Avoid,12.72,12.16,67.00,18.92,Healthcare,1.1716982385389145,37.03316887847288,0.32182376838793764,Earnings in 4d,tech:volatility:0.86; tech:volume:0.08; fund:accruals:0.97; fund:sector_value:0.87
+ZTS,High Risk / Avoid,12.23,24.39,59.72,22.09,Healthcare,0.8732089262287179,45.31876647030312,0.2749224047510081,High leverage (D/E 2.8),tech:volatility:0.95; tech:breakout:0.38; fund:margin:1.00; fund:accruals:1.00
+LUV,High Risk / Avoid,10.96,28.34,49.14,21.33,Industrials,1.7189970375259516,45.47011862711603,0.633653475426659,High beta (1.72); High vol regime (63%),tech:breakout:0.37; tech:momentum:0.34; fund:accruals:1.00; fund:leverage:0.75
+CL,High Risk / Avoid,10.62,36.37,43.02,23.44,Consumer Defensive,0.14994128985595154,47.705767628853735,0.2544775835759088,High leverage (D/E 23.4); Earnings in 6d,tech:volatility:0.99; tech:breakout:0.57; fund:accruals:1.00; fund:growth:0.53
+PLTR,High Risk / Avoid,10.33,24.28,53.68,23.68,Technology,1.5506364484721995,48.63959270321921,0.5998605449931307,High beta (1.55); High leverage (D/E 3.1); Earnings in 10d,tech:breakout:0.61; tech:momentum:0.32; fund:margin:1.00; fund:accruals:1.00
+BBY,High Risk / Avoid,10.24,12.19,55.77,17.48,Consumer Cyclical,0.2688023909674319,40.498112560708044,0.3492888745594308,,tech:volatility:0.80; tech:breakout:0.12; fund:accruals:1.00; fund:sector_value:0.79
+CCL,High Risk / Avoid,10.05,21.80,57.50,22.07,,2.618226411540078,49.48728265413453,0.635416963891446,High beta (2.62); High vol regime (64%),tech:breakout:0.53; tech:momentum:0.35; fund:accruals:1.00; fund:sector_value:0.50
+SNOW,High Risk / Avoid,9.74,24.98,49.14,21.39,Technology,1.4282631710309055,41.59919178272288,0.6919502565427883,High beta (1.43); High vol regime (69%),tech:breakout:0.46; tech:volume:0.41; fund:accruals:1.00; fund:growth:0.69
+KMB,High Risk / Avoid,9.41,30.85,44.23,23.04,Consumer Defensive,0.15168644035425727,47.49770162757932,0.2384477266669015,High leverage (D/E 4.6); Earnings in 3d,tech:volatility:0.98; tech:breakout:0.60; fund:accruals:1.00; fund:sector_value:0.59
+RCAT,High Risk / Avoid,7.01,16.57,48.15,24.90,Industrials,3.013493916713091,43.601730907548784,1.166292154087953,High beta (3.01); High leverage (D/E 7.5); High vol regime (117%),tech:trend:0.25; tech:volume:0.22; fund:sector_value:1.00; fund:growth:0.50
+MMM,High Risk / Avoid,3.41,18.30,47.90,23.42,Industrials,0.9532982736426502,41.35670722113473,0.28900809265726884,High leverage (D/E 4.0),tech:volatility:0.92; tech:breakout:0.21; fund:accruals:0.75; fund:sector_value:0.66
+NCLH,High Risk / Avoid,2.41,7.29,57.48,21.72,,2.5371780235302754,40.9924828565987,0.7034344406789587,High beta (2.54); High vol regime (70%); Earnings in 9d,tech:breakout:0.19; tech:momentum:0.10; fund:accruals:1.00; fund:growth:0.50
+CHWY,High Risk / Avoid,1.72,14.75,41.33,20.36,Consumer Cyclical,1.3974094570563005,49.473086814749664,0.5636406014474808,High beta (1.40),tech:volatility:0.37; tech:breakout:0.36; fund:accruals:1.00; fund:leverage:0.63
+KR,High Risk / Avoid,0.00,17.16,29.02,22.17,Consumer Defensive,-0.8045231301410705,41.17469632031516,0.3134711576930046,High leverage (D/E 4.2),tech:volatility:0.87; tech:momentum:0.20; fund:accruals:1.00; fund:growth:0.24

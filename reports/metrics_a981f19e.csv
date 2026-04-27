@@ -1,0 +1,65 @@
+ticker,classification,final_score,tech_score,fund_score,risk_penalty,sector,beta,rsi_14,ann_vol,risk_flags,contributors
+GOOG,Bullish Setup,61.43,69.49,66.31,0.00,Communication Services,1.1912643977448054,62.09065659745711,0.26737507092368556,,tech:volatility:0.96; tech:breakout:0.92; fund:margin:1.00
+NEM,Bullish Setup,60.69,71.54,75.27,5.00,Basic Materials,1.4281548712160754,63.29741467182442,0.5434746054993134,High beta (1.43); Recent gap 5.9%,tech:trend:1.00; tech:breakout:0.96; fund:margin:1.00
+BAC,Neutral Watchlist,58.75,70.04,69.21,4.00,Financial Services,1.0313424905998307,67.24114432689929,0.26655311221520156,Earnings in 4d,tech:volatility:0.97; tech:breakout:0.95; fund:margin:1.00
+MU,Neutral Watchlist,57.72,50.00,86.34,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:1.00
+SBUX,Neutral Watchlist,57.15,69.35,54.32,0.00,Consumer Cyclical,1.101078701045511,55.9447397381393,0.31242382061506785,,tech:trend:1.00; tech:volatility:0.88; fund:accruals:1.00
+CNQ.TO,Neutral Watchlist,56.47,50.00,82.78,0.00,Energy,,,,,fund:sector_value:1.00; fund:margin:1.00
+BNS.TO,Neutral Watchlist,56.07,50.00,81.63,0.00,Financial Services,,,,,fund:margin:1.00; fund:accruals:0.98
+TD.TO,Neutral Watchlist,55.43,50.00,79.79,0.00,Financial Services,,,,,fund:sector_value:1.00; fund:margin:1.00
+ASTS,Neutral Watchlist,55.43,63.32,81.73,8.00,Technology,3.9528976664890356,54.01627119718852,1.1059155772847091,High beta (3.95); Recent gap 8.7%; High vol regime (111%),tech:trend:1.00; tech:breakout:0.77; fund:sector_value:1.00
+FLY,Neutral Watchlist,54.97,50.00,78.48,0.00,Industrials,,,,,fund:accruals:1.00; fund:leverage:0.91
+IONQ,Neutral Watchlist,54.61,50.00,77.45,0.00,Technology,,,,,fund:accruals:1.00; fund:sector_value:0.90
+AMZN,Neutral Watchlist,54.45,50.00,77.00,0.00,Consumer Cyclical,,,,,fund:accruals:1.00; fund:leverage:0.86
+SLB,Neutral Watchlist,53.38,50.00,73.93,0.00,Energy,,,,,fund:accruals:1.00; fund:leverage:0.85
+ADBE,Neutral Watchlist,53.01,50.00,72.89,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:1.00
+MSFT,Neutral Watchlist,53.00,50.00,72.86,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:1.00
+ASML,Neutral Watchlist,52.08,76.78,53.87,9.00,Technology,2.3794827060107147,61.39479648995663,0.4572514620026574,High beta (2.38); Recent gap 8.8%; Earnings in 4d,tech:trend:1.00; tech:breakout:1.00; fund:margin:1.00
+META,Neutral Watchlist,51.94,50.00,69.84,0.00,Communication Services,,,,,fund:margin:1.00; fund:accruals:1.00
+TSM,Neutral Watchlist,51.59,50.00,68.84,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:1.00
+NFLX,Neutral Watchlist,51.31,50.00,68.02,0.00,Communication Services,,,,,fund:margin:0.98; fund:accruals:0.85
+CRM,Neutral Watchlist,51.16,50.00,67.59,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.90
+NKE,Neutral Watchlist,51.02,50.00,67.20,0.00,Consumer Cyclical,,,,,fund:sector_value:1.00; fund:accruals:1.00
+UNH,Neutral Watchlist,50.17,50.00,64.77,0.00,Healthcare,,,,,fund:accruals:1.00; fund:sector_value:0.75
+AAPL,Neutral Watchlist,49.80,50.00,63.72,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:0.99
+GD,Neutral Watchlist,49.79,50.00,63.69,0.00,Industrials,,,,,fund:accruals:1.00; fund:leverage:0.87
+ENB.TO,Neutral Watchlist,49.26,50.00,62.18,0.00,Energy,,,,,fund:accruals:1.00; fund:growth:0.80
+COST,Neutral Watchlist,49.11,50.00,61.73,0.00,Consumer Defensive,,,,,fund:accruals:1.00; fund:leverage:0.80
+MRVL,Neutral Watchlist,48.83,50.00,60.93,0.00,Technology,,,,,fund:margin:1.00; fund:leverage:0.89
+OKLO,Neutral Watchlist,48.33,50.00,59.51,0.00,Utilities,,,,,fund:accruals:1.00; fund:leverage:0.97
+MRNA,Neutral Watchlist,48.24,50.00,59.25,0.00,Healthcare,,,,,fund:sector_value:1.00; fund:accruals:1.00
+RTX,Neutral Watchlist,48.23,50.00,59.23,0.00,Industrials,,,,,fund:accruals:1.00; fund:leverage:0.80
+SNDK,Neutral Watchlist,47.84,50.00,58.11,0.00,Technology,,,,,fund:accruals:1.00; fund:sector_value:0.86
+AMAT,Neutral Watchlist,47.31,50.00,56.61,0.00,Technology,,,,,fund:margin:1.00; fund:accruals:1.00
+QCOM,Neutral Watchlist,47.25,50.00,56.42,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.79
+POET,Neutral Watchlist,46.87,50.00,55.33,0.00,Technology,,,,,fund:accruals:1.00; fund:growth:0.91
+MFC.TO,Neutral Watchlist,46.55,50.00,54.42,0.00,Financial Services,,,,,fund:accruals:1.00; fund:leverage:0.84
+CAT,Neutral Watchlist,46.55,50.00,54.42,0.00,Industrials,,,,,fund:accruals:1.00; fund:growth:0.70
+FCX,Neutral Watchlist,46.51,50.00,54.30,0.00,Basic Materials,,,,,fund:accruals:1.00; fund:leverage:0.89
+GS,Neutral Watchlist,46.42,50.00,54.07,0.00,,,,,,fund:accruals:0.66; fund:sector_value:0.56
+LTRX,Neutral Watchlist,46.33,50.00,53.80,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.92
+BA,Neutral Watchlist,46.29,63.97,43.16,4.00,Industrials,0.988876003473428,55.665430162452566,0.31934759133316765,High leverage (D/E 10.3),tech:breakout:0.89; tech:volatility:0.86; fund:accruals:0.93
+JPM,Neutral Watchlist,45.85,50.00,52.43,0.00,Financial Services,,,,,fund:margin:1.00; fund:sector_value:0.62
+AXP,Neutral Watchlist,45.58,50.00,51.67,0.00,Financial Services,,,,,fund:accruals:1.00; fund:margin:0.71
+MA,Neutral Watchlist,45.55,50.00,51.57,0.00,Financial Services,,,,,fund:margin:1.00; fund:accruals:1.00
+LMT,Bearish Setup,44.90,50.00,49.71,0.00,Industrials,,,,,fund:accruals:1.00; fund:sector_value:0.55
+NVDA,Bearish Setup,44.44,50.00,48.41,0.00,Technology,,,,,fund:margin:1.00; fund:growth:0.78
+DE,Bearish Setup,42.83,50.00,43.79,0.00,Industrials,,,,,fund:accruals:1.00; fund:margin:0.51
+AMD,Bearish Setup,42.52,50.00,42.92,0.00,Technology,,,,,fund:accruals:1.00; fund:growth:0.65
+KULR,Bearish Setup,42.42,50.00,42.64,0.00,Technology,,,,,fund:accruals:1.00; fund:leverage:0.60
+TSLA,Bearish Setup,41.89,50.00,41.11,0.00,Consumer Cyclical,,,,,fund:accruals:1.00; fund:leverage:0.94
+CVX,Bearish Setup,41.71,50.00,40.61,0.00,Energy,,,,,fund:accruals:1.00; fund:leverage:0.92
+LLY,Bearish Setup,40.77,32.52,65.38,0.00,Healthcare,0.6194898947490047,47.58058422043101,0.4167492529738601,,tech:volatility:0.67; tech:breakout:0.49; fund:margin:1.00
+V,Bearish Setup,40.09,33.27,62.27,0.00,Financial Services,0.6323422411510888,46.59831165059749,0.22253558659886916,,tech:volatility:0.94; tech:breakout:0.56; fund:margin:1.00
+URA,Bearish Setup,39.95,50.00,35.56,0.00,,,,,,fund:growth:0.50; fund:margin:0.50
+XOM,Bearish Setup,39.92,38.66,59.01,2.00,Energy,-0.4600721320274971,41.68649418239916,0.2922013868499435,Recent gap 6.3%,tech:volatility:0.92; tech:trend:0.75; fund:accruals:1.00
+LUNR,Bearish Setup,37.51,50.00,28.59,0.00,Industrials,,,,,fund:accruals:1.00; fund:leverage:0.39
+NOW,Bearish Setup,32.86,22.62,58.34,0.00,Technology,0.18294709518226518,22.40272008576932,0.5397589513449319,,tech:volume:1.00; tech:volatility:0.42; fund:accruals:1.00
+PANW,High Risk / Avoid,27.32,33.42,36.96,4.00,Technology,0.7792180279024361,44.200613935446405,0.44816997850449297,High leverage (D/E 4.9),tech:volume:0.90; tech:volatility:0.60; fund:accruals:1.00
+ABBV,High Risk / Avoid,27.11,22.44,42.20,0.00,Healthcare,0.3325631936527687,41.573422148074116,0.2554590012163374,,tech:volatility:0.99; tech:momentum:0.32; fund:accruals:1.00
+RGTI,High Risk / Avoid,25.70,26.58,54.51,8.00,Technology,3.0584410573258407,46.0153980692324,0.8467761340064264,High beta (3.06); Recent gap 9.4%; High vol regime (85%),tech:momentum:0.61; tech:breakout:0.46; fund:accruals:1.00
+ORCL,High Risk / Avoid,22.21,14.12,61.27,7.00,Technology,1.6799364165024195,38.41556017902692,0.5232179510999573,High beta (1.68); High leverage (D/E 4.2),tech:volume:0.45; tech:volatility:0.45; fund:margin:1.00
+PLTR,High Risk / Avoid,21.85,20.70,49.91,7.00,Technology,1.4060506622280664,34.126154235252486,0.5691160481459132,High beta (1.41); High leverage (D/E 3.1),tech:volume:1.00; tech:volatility:0.36; fund:margin:1.00
+OPTT,High Risk / Avoid,21.41,15.04,54.69,6.00,Industrials,3.188183391201645,46.06226868366991,1.174307585766063,High beta (3.19); High vol regime (117%),tech:breakout:0.37; tech:momentum:0.30; fund:accruals:1.00
+RCAT,High Risk / Avoid,17.07,22.22,48.15,12.00,Industrials,3.4343292821587488,45.242686657285844,1.2213622236078368,High beta (3.43); High leverage (D/E 7.5); Recent gap 9.5%; High vol regime (122%),tech:trend:0.50; tech:breakout:0.16; fund:sector_value:1.00
+SMR,High Risk / Avoid,12.30,12.39,38.52,8.00,Industrials,3.472838746752979,32.64178236974108,0.8696917526976183,High beta (3.47); Recent gap 7.2%; High vol regime (87%),tech:momentum:0.34; tech:volume:0.23; fund:sector_value:0.82

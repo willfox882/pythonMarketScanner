@@ -1,0 +1,124 @@
+deploy_plan.txt — Recommended Rollout Stages & Pass/Fail Criteria
+=====================================================================
+DOCUMENTATION ONLY. This file must NOT be executed by Claude Code or any
+automated system. All deployment stages require human review and decision.
+Claude will not run, simulate, or trigger any stage described below.
+
+Version: scoring_version 3.0.0
+Date:    2026-04-23
+Author:  Quant Platform — documentation only
+
+
+STAGE 0: Test Suite Validation
+--------------------------------
+Description: Run full automated test suite before any deployment.
+Command (human-run): bash tests/run_all_tests.sh
+
+Pass criteria:
+  - All pytest tests pass (exit 0).
+  - test_integration_basic.py completes without exceptions.
+  - No test marked as XFAIL or SKIP unexpectedly.
+
+Fail action: Fix failing tests before proceeding. Do not deploy.
+
+
+STAGE 1: Offline Backtest Validation
+---------------------------------------
+Description: Run historical backtest on 12 months of cached data.
+Scope: 5–20 representative tickers across 3+ sectors.
+Tool: backtest/engine.py (for simulation) + backtest/execution_model.py
+
+Pass criteria:
+  - Sharpe ratio > 0.5 on out-of-sample 6-month window.
+  - Maximum drawdown < 20%.
+  - At least 80% of tickers produce valid (non-NaN) conviction scores.
+  - data_quality.overall >= 0.8 for >= 95% tickers.
+  - monitoring_report shows no alerts on all test dates.
+
+Fail action: Investigate failing tickers; revert scoring changes; re-test.
+
+
+STAGE 2: Human-Run Paper Trading (14 days minimum)
+----------------------------------------------------
+Description: Run daily pipeline (swing_scanner.py) in report-only mode.
+No capital is deployed. Human reviews outputs daily.
+This stage MUST be run by a human; Claude does not run it.
+
+Activities:
+  - Run: python swing_scanner.py (human action)
+  - Review daily HTML reports in reports/ directory.
+  - Inspect history.db conviction trend plots in dashboard.
+  - Verify smoothed vs raw conviction delta < 6 pts/day on median.
+  - Check monitoring_{date}.json daily for alerts.
+
+Pass criteria:
+  - No data_quality alerts (< 80%) on > 5% of tickers over the 14-day window.
+  - Smoothed conviction changes are directionally consistent with price moves.
+  - No runtime exceptions in swing_scanner.log.
+  - model_audit_{run_id}.json written correctly for each run.
+  - factor IC (30d rolling) > 0.02 on at least 3 core factors.
+
+Fail action: Review alerts, fix source, restart 14-day window.
+
+
+STAGE 3: Canary Live Deployment (human-supervised)
+----------------------------------------------------
+Description: Deploy to a canary account with a small allocation (< 5% of capital).
+This stage requires explicit human authorization and oversight.
+Claude is NOT involved in this stage.
+
+Requirements:
+  - STAGE 2 pass criteria fully met.
+  - Human signs off on pass/fail metrics from Stages 0–2.
+  - Broker API connectivity tested independently by human.
+  - Hard stop-loss rules configured before any live execution.
+
+Monitoring during canary:
+  - Daily review of monitoring_{date}.json alerts.
+  - Daily review of dashboard conviction trends.
+  - Stop and revert if max drawdown exceeds 8% in any 5-day window.
+
+Pass criteria (4-week canary):
+  - Live P&L consistent with backtest within ±3% annualized Sharpe.
+  - No data pipeline failures (all tickers processed daily).
+  - No conviction drift alerts (daily median change > 6 pts) for > 3 consecutive days.
+
+Fail action: Stop canary, review logs, revert to v2.0.0 if systemic issue.
+
+
+STAGE 4: Full Deployment (human decision)
+------------------------------------------
+Description: Graduate canary to full allocation.
+Requires human sign-off on all prior stages.
+
+Objective pass/fail criteria:
+  - All Stage 0–3 criteria met.
+  - 4-week canary complete without material drawdown breach.
+  - Monitoring dashboards reviewed and approved by a human decision-maker.
+
+Post-deployment monitoring:
+  - Run tests/run_all_tests.sh on each code change before redeployment.
+  - Check monitoring_{date}.json daily for ongoing alerts.
+  - Quarterly review of factor IC rolling 90d vs threshold (> 0.01).
+  - Quarterly review of scoring_version for staleness.
+
+
+ROLLBACK PROCEDURE
+------------------
+To revert to scoring_version 2.0.0:
+  1. (Human) git checkout <v2.0.0-tag> -- swing_pkg/scoring_engine.py swing_pkg/risk_engine.py
+  2. (Human) Run: bash tests/run_all_tests.sh
+  3. (Human) Restart daily pipeline: python swing_scanner.py
+  4. Verify history.db conviction history is intact (migrations are additive).
+
+Note: All schema migrations (history_store.py) are additive only and are safe
+to leave in place during a rollback.
+
+
+NOTES
+-----
+- deploy_plan.txt is documentation only.
+- Claude Code will not execute any stage in this plan.
+- All "Run" and "Deploy" instructions are for human operators only.
+- The backtest/execution_model.py and backtest/engine.py are for simulation
+  purposes only and do not interface with any live brokerage.

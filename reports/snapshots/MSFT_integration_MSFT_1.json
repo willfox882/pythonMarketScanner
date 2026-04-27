@@ -1,0 +1,138 @@
+{
+  "ticker": "MSFT",
+  "run_id": "integration_MSFT_1",
+  "scoring_version": "3.1.0",
+  "generated_at": "2026-04-24T23:46:13.599472+00:00",
+  "sections": {
+    "executive_summary": {
+      "label": "Watch",
+      "color": "#ffd740",
+      "smoothed_conviction": 54.42731482299237,
+      "raw_conviction": 51.41259521941508,
+      "alpha_used": 0.25348556290094226,
+      "regime": "BEARISH",
+      "narrative": "Conviction score 54.4 \u2192 <strong>Watch</strong>. Regime: BEARISH. Smoothing alpha: 0.253. Mixed signals; reduce size or wait for better entry."
+    },
+    "top_drivers": {
+      "technical_score": 71.58,
+      "fundamental_score": 44.67,
+      "risk_penalty": 2.43,
+      "value_opportunity_score": 3.11,
+      "technical_pct": 60.0,
+      "fundamental_pct": 37.4,
+      "vo_pct": 2.6,
+      "top_contributors": [
+        "tech:rsi",
+        "fund:pe_percentile"
+      ]
+    },
+    "data_quality": {
+      "overall_quality": 0.8973,
+      "quality_label": "Fair",
+      "passes_threshold": true,
+      "timestamp": "2026-04-24T23:46:13.599289+00:00"
+    },
+    "fundamental": {
+      "fundamental_score": 44.67,
+      "peer_tickers": [
+        "AAPL",
+        "NVDA",
+        "TSLA"
+      ],
+      "peer_rank": "5/5",
+      "metrics_rows": [
+        [
+          "Fundamental Score",
+          44.67
+        ],
+        [
+          "Peer Group Size",
+          3
+        ]
+      ]
+    },
+    "technical": {
+      "technical_score": 71.5761112644267,
+      "price": 157.8755,
+      "ema20": 156.3836,
+      "ema50": 154.2617,
+      "ema200": null,
+      "rsi": 57.92,
+      "macd_hist": -0.2721,
+      "volume_zscore": -0.107,
+      "breakout_distance_pct": -1.39,
+      "sparkline_values": [
+        154.7133,
+        155.587,
+        154.586,
+        154.9763,
+        155.1882,
+        155.5591,
+        156.952,
+        157.3348,
+        158.4383,
+        158.5771,
+        159.068,
+        160.1074,
+        157.8229,
+        157.3506,
+        156.6436,
+        155.6771,
+        155.2804,
+        157.6507,
+        156.3229,
+        157.8755
+      ],
+      "narrative": "RSI 58 is neutral."
+    },
+    "risk_profile": {
+      "risk_penalty": 2.4309198945238633,
+      "risk_flags": [],
+      "pullback_quality": "",
+      "regime_score": -0.4749735430309624,
+      "narrative": "Risk profile is clean."
+    },
+    "execution": {
+      "expected_spread_pct": 0.0001,
+      "expected_slippage_pct": 0.00520346,
+      "suggested_adv_pct": 0.5,
+      "reference_adv": 1000000.0,
+      "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.06 bps (spread 0.01 + slippage 0.52 bps one-way)."
+    },
+    "catalysts": {
+      "volume_zscore": 0.0,
+      "abnormal_volume": false,
+      "sector_move_proxy": false,
+      "news_proxy_active": false,
+      "note": "No abnormal catalyst proxy detected."
+    },
+    "checklist": {
+      "items": [
+        "Conviction label: Watch",
+        "Regime: BEARISH",
+        "\u25e6 Wait for conviction > 60 before adding",
+        "\u25e6 Reduce position if held; do not add",
+        "\u26a0 Bearish regime \u2014 reduce overall exposure"
+      ],
+      "n_items": 5
+    },
+    "appendix": {
+      "ticker": "MSFT",
+      "run_id": "integration_MSFT_1",
+      "scoring_version": "3.1.0",
+      "report_date": "2026-04-24",
+      "peer_tickers": [
+        "AAPL",
+        "NVDA",
+        "TSLA"
+      ],
+      "raw_exposures": {
+        "technical_score": 71.5761112644267,
+        "fundamental_score": 44.665340849357655,
+        "risk_penalty": 2.4309198945238633,
+        "vo_score": 3.105770629208713,
+        "alpha_used": 0.25348556290094226
+      }
+    }
+  }
+}

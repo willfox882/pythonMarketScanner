@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title":   "DeepDiveReport",
+  "description": "Schema for the generate_deep_dive() return dict (sections sub-dict).",
+  "type": "object",
+  "required": ["ticker","run_id","scoring_version","sections","html","generated_at"],
+  "properties": {
+    "ticker":          {"type": "string"},
+    "run_id":          {"type": "string"},
+    "scoring_version": {"type": "string"},
+    "generated_at":    {"type": "string", "format": "date-time"},
+    "html":            {"type": "string"},
+    "sections": {
+      "type": "object",
+      "required": [
+        "executive_summary","top_drivers","data_quality","fundamental",
+        "technical","risk_profile","execution","catalysts","checklist","appendix"
+      ],
+      "properties": {
+        "executive_summary": {
+          "type": "object",
+          "required": ["label","smoothed_conviction","raw_conviction","regime","narrative"],
+          "properties": {
+            "label":               {"type": "string", "enum": ["Strong Buy","Buy","Watch","Sell","Avoid"]},
+            "smoothed_conviction": {"type": "number", "minimum": 0, "maximum": 100},
+            "raw_conviction":      {"type": "number"},
+            "alpha_used":          {"type": "number"},
+            "regime":              {"type": "string"},
+            "narrative":           {"type": "string"}
+          }
+        },
+        "top_drivers": {
+          "type": "object",
+          "required": ["technical_score","fundamental_score","risk_penalty","top_contributors"],
+          "properties": {
+            "technical_score":         {"type": "number"},
+            "fundamental_score":       {"type": "number"},
+            "risk_penalty":            {"type": "number"},
+            "value_opportunity_score": {"type": "number"},
+            "technical_pct":           {"type": "number"},
+            "fundamental_pct":         {"type": "number"},
+            "vo_pct":                  {"type": "number"},
+            "top_contributors":        {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "data_quality": {
+          "type": "object",
+          "required": ["overall_quality","passes_threshold"],
+          "properties": {
+            "overall_quality":  {"type": "number"},
+            "quality_label":    {"type": "string"},
+            "passes_threshold": {"type": "boolean"},
+            "timestamp":        {"type": "string"}
+          }
+        },
+        "fundamental": {
+          "type": "object",
+          "properties": {
+            "fundamental_score": {"type": "number"},
+            "peer_tickers":      {"type": "array"},
+            "peer_rank":         {"type": ["string","null"]},
+            "metrics_rows":      {"type": "array"}
+          }
+        },
+        "technical": {
+          "type": "object",
+          "properties": {
+            "technical_score":       {"type": "number"},
+            "price":                 {"type": ["number","null"]},
+            "ema20":                 {"type": ["number","null"]},
+            "ema50":                 {"type": ["number","null"]},
+            "ema200":                {"type": ["number","null"]},
+            "rsi":                   {"type": ["number","null"]},
+            "macd_hist":             {"type": ["number","null"]},
+            "volume_zscore":         {"type": ["number","null"]},
+            "breakout_distance_pct": {"type": ["number","null"]},
+            "sparkline_values":      {"type": "array"},
+            "narrative":             {"type": "string"}
+          }
+        },
+        "risk_profile": {
+          "type": "object",
+          "required": ["risk_penalty","risk_flags","narrative"],
+          "properties": {
+            "risk_penalty":    {"type": "number"},
+            "risk_flags":      {"type": "array"},
+            "pullback_quality":{"type": "string"},
+            "regime_score":    {"type": "number"},
+            "narrative":       {"type": "string"}
+          }
+        },
+        "execution": {
+          "type": "object",
+          "properties": {
+            "expected_spread_pct":   {"type": "number"},
+            "expected_slippage_pct": {"type": "number"},
+            "suggested_adv_pct":     {"type": "number"},
+            "reference_adv":         {"type": "number"},
+            "narrative":             {"type": "string"}
+          }
+        },
+        "catalysts": {
+          "type": "object",
+          "required": ["volume_zscore","news_proxy_active","note"],
+          "properties": {
+            "volume_zscore":     {"type": "number"},
+            "abnormal_volume":   {"type": "boolean"},
+            "sector_move_proxy": {"type": "boolean"},
+            "news_proxy_active": {"type": "boolean"},
+            "note":              {"type": "string"}
+          }
+        },
+        "checklist": {
+          "type": "object",
+          "required": ["items"],
+          "properties": {
+            "items":   {"type": "array", "items": {"type": "string"}},
+            "n_items": {"type": "integer"}
+          }
+        },
+        "appendix": {
+          "type": "object",
+          "required": ["ticker","run_id","scoring_version"],
+          "properties": {
+            "ticker":          {"type": "string"},
+            "run_id":          {"type": "string"},
+            "scoring_version": {"type": "string"},
+            "report_date":     {"type": "string"},
+            "peer_tickers":    {"type": "array"},
+            "raw_exposures":   {"type": "object"}
+          }
+        }
+      }
+    }
+  }
+}

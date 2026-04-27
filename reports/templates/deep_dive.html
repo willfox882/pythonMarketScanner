@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!--
+reports/templates/deep_dive.html — Static reference template for deep dive reports.
+The actual report is rendered programmatically in reports/deep_dive.py.
+This file documents the intended structure. Sections are injected as HTML strings.
+-->
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Deep Dive — $TICKER</title>
+  <!-- CSS is inlined by build_html_report() in formatters.py -->
+</head>
+<body>
+  <h1>Deep Dive: $TICKER</h1>
+
+  <!-- 1. Executive Summary -->
+  <div class="section" id="executive_summary">
+    <h2 class="section-title">Executive Summary</h2>
+    <!-- conviction chip, bar, kv table, narrative -->
+  </div>
+
+  <!-- 2. Top 3 Drivers -->
+  <div class="section" id="top_drivers">
+    <h2 class="section-title">Top 3 Drivers</h2>
+    <!-- technical_pct, fundamental_pct, vo_pct bars + table -->
+  </div>
+
+  <!-- 3. Data Quality Snapshot -->
+  <div class="section" id="data_quality">
+    <h2 class="section-title">Data Quality Snapshot</h2>
+    <!-- overall_quality bar + status -->
+  </div>
+
+  <!-- 4. Fundamental Analysis -->
+  <div class="section" id="fundamental">
+    <h2 class="section-title">Fundamental Analysis</h2>
+    <!-- PE, PEG, growth, margins, peer rank -->
+  </div>
+
+  <!-- 5. Technical Analysis -->
+  <div class="section" id="technical">
+    <h2 class="section-title">Technical Analysis</h2>
+    <!-- EMA 20/50/200, RSI, MACD hist, volume zscore, sparkline -->
+  </div>
+
+  <!-- 6. Risk Profile -->
+  <div class="section" id="risk_profile">
+    <h2 class="section-title">Risk Profile</h2>
+    <!-- risk penalty, flags, regime score -->
+  </div>
+
+  <!-- 7. Execution Considerations -->
+  <div class="section" id="execution">
+    <h2 class="section-title">Execution Considerations</h2>
+    <!-- suggested ADV%, expected spread/slippage -->
+  </div>
+
+  <!-- 8. Catalysts & News Proxy -->
+  <div class="section" id="catalysts">
+    <h2 class="section-title">Catalysts &amp; News Proxy</h2>
+    <!-- volume zscore, abnormal flag, sector move -->
+  </div>
+
+  <!-- 9. Actionable Checklist -->
+  <div class="section" id="checklist">
+    <h2 class="section-title">Actionable Checklist</h2>
+    <!-- deterministic buy/hold/sell/watch items -->
+  </div>
+
+  <!-- 10. Appendix -->
+  <div class="section" id="appendix">
+    <h3 class="section-title">Appendix</h3>
+    <!-- raw exposures, peer list, scoring_version, run_id -->
+  </div>
+
+  <div class="footer">
+    run_id: $RUN_ID | scoring_version: $SCORING_VERSION |
+    FOR RESEARCH ONLY — NOT INVESTMENT ADVICE
+  </div>
+</body>
+</html>

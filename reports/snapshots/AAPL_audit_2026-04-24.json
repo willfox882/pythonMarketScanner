@@ -1,0 +1,144 @@
+{
+  "ticker": "AAPL",
+  "run_id": "audit",
+  "scoring_version": "3.1.0",
+  "generated_at": "2026-04-24T19:53:55.265911+00:00",
+  "sections": {
+    "executive_summary": {
+      "label": "Sell",
+      "color": "#ff6d00",
+      "smoothed_conviction": 40.58,
+      "raw_conviction": 40.58,
+      "alpha_used": 0.406,
+      "regime": "BULLISH",
+      "narrative": "Conviction score 40.6 \u2192 <strong>Sell</strong>. Regime: BULLISH. Smoothing alpha: 0.406. Unfavourable risk/reward; avoid new positions."
+    },
+    "top_drivers": {
+      "technical_score": 66.56,
+      "fundamental_score": 65.83,
+      "risk_penalty": 18.07,
+      "value_opportunity_score": 0.0,
+      "technical_pct": 50.3,
+      "fundamental_pct": 49.7,
+      "vo_pct": 0.0,
+      "top_contributors": []
+    },
+    "data_quality": {
+      "overall_quality": 1.0,
+      "quality_label": "Good",
+      "passes_threshold": true,
+      "timestamp": "2026-04-24T19:53:55.265640+00:00"
+    },
+    "fundamental": {
+      "fundamental_score": 65.83,
+      "peer_tickers": [],
+      "peer_rank": null,
+      "metrics_rows": [
+        [
+          "Fundamental Score",
+          65.83
+        ],
+        [
+          "Peer Group Size",
+          0
+        ],
+        [
+          "P/E (trailing)",
+          34.66
+        ],
+        [
+          "PEG Ratio",
+          2.46
+        ],
+        [
+          "Revenue Growth (1Y)",
+          "15.7%"
+        ],
+        [
+          "Profit Margin",
+          "27.0%"
+        ]
+      ]
+    },
+    "technical": {
+      "technical_score": 66.56,
+      "price": 270.25,
+      "ema20": 263.9822,
+      "ema50": 261.6206,
+      "ema200": 251.8908,
+      "rsi": 61.03,
+      "macd_hist": 1.4768,
+      "volume_zscore": -1.766,
+      "breakout_distance_pct": -1.16,
+      "sparkline_values": [
+        248.8,
+        246.63,
+        253.79,
+        255.63,
+        255.92,
+        258.86,
+        253.5,
+        258.9,
+        260.49,
+        260.48,
+        259.2,
+        258.83,
+        266.43,
+        263.4,
+        270.23,
+        273.05,
+        266.17,
+        273.17,
+        273.43,
+        270.25
+      ],
+      "narrative": "RSI 61 is neutral. Price above all major EMAs \u2014 strong uptrend."
+    },
+    "risk_profile": {
+      "risk_penalty": 18.07,
+      "risk_flags": [
+        "Earnings in 6d"
+      ],
+      "pullback_quality": "",
+      "regime_score": 0.4474,
+      "narrative": "Elevated risk penalty (18.1 pts) \u2014 reduce size. Active flags: Earnings in 6d."
+    },
+    "execution": {
+      "expected_spread_pct": 5.734e-05,
+      "expected_slippage_pct": 0.00520346,
+      "suggested_adv_pct": 0.5,
+      "reference_adv": 46362378.0,
+      "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.05 bps (spread 0.01 + slippage 0.52 bps one-way)."
+    },
+    "catalysts": {
+      "volume_zscore": 0.0,
+      "abnormal_volume": false,
+      "sector_move_proxy": false,
+      "news_proxy_active": false,
+      "note": "No abnormal catalyst proxy detected."
+    },
+    "checklist": {
+      "items": [
+        "Conviction label: Sell",
+        "Regime: BULLISH",
+        "\u2717 Exit or avoid position",
+        "\u2717 Re-evaluate after next scoring run"
+      ],
+      "n_items": 4
+    },
+    "appendix": {
+      "ticker": "AAPL",
+      "run_id": "audit",
+      "scoring_version": "3.1.0",
+      "report_date": "2026-04-24",
+      "peer_tickers": [],
+      "raw_exposures": {
+        "technical_score": 66.56,
+        "fundamental_score": 65.83,
+        "risk_penalty": 18.07,
+        "vo_score": null,
+        "alpha_used": 0.406
+      }
+    }
+  }
+}

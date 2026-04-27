@@ -1,0 +1,145 @@
+{
+  "ticker": "TD.TO",
+  "run_id": "audit",
+  "scoring_version": "3.1.0",
+  "generated_at": "2026-04-24T23:46:10.911928+00:00",
+  "sections": {
+    "executive_summary": {
+      "label": "Avoid",
+      "color": "#ff1744",
+      "smoothed_conviction": 15.95,
+      "raw_conviction": 15.95,
+      "alpha_used": 0.5127,
+      "regime": "BULLISH",
+      "narrative": "Conviction score 15.9 \u2192 <strong>Avoid</strong>. Regime: BULLISH. Smoothing alpha: 0.513. Unfavourable risk/reward; avoid new positions."
+    },
+    "top_drivers": {
+      "technical_score": 18.74,
+      "fundamental_score": 73.75,
+      "risk_penalty": 23.67,
+      "value_opportunity_score": 0.0,
+      "technical_pct": 20.3,
+      "fundamental_pct": 79.7,
+      "vo_pct": 0.0,
+      "top_contributors": []
+    },
+    "data_quality": {
+      "overall_quality": 1.0,
+      "quality_label": "Good",
+      "passes_threshold": true,
+      "timestamp": "2026-04-24T23:46:10.911640+00:00"
+    },
+    "fundamental": {
+      "fundamental_score": 73.75,
+      "peer_tickers": [],
+      "peer_rank": null,
+      "metrics_rows": [
+        [
+          "Fundamental Score",
+          73.75
+        ],
+        [
+          "Peer Group Size",
+          0
+        ],
+        [
+          "P/E (trailing)",
+          11.63
+        ],
+        [
+          "PEG Ratio",
+          0.91
+        ],
+        [
+          "Revenue Growth (1Y)",
+          "21.1%"
+        ],
+        [
+          "Profit Margin",
+          "33.0%"
+        ]
+      ]
+    },
+    "technical": {
+      "technical_score": 18.74,
+      "price": 2.41,
+      "ema20": 2.4651,
+      "ema50": 2.643,
+      "ema200": 4.2046,
+      "rsi": 56.88,
+      "macd_hist": 0.0434,
+      "volume_zscore": -1.057,
+      "breakout_distance_pct": -11.4,
+      "sparkline_values": [
+        2.24,
+        2.17,
+        2.37,
+        2.02,
+        2.11,
+        2.19,
+        2.15,
+        2.27,
+        2.1,
+        2.16,
+        2.33,
+        2.37,
+        2.64,
+        2.49,
+        2.56,
+        2.6,
+        2.58,
+        2.72,
+        2.47,
+        2.41
+      ],
+      "narrative": "RSI 57 is neutral. Price below all major EMAs \u2014 downtrend intact."
+    },
+    "risk_profile": {
+      "risk_penalty": 23.67,
+      "risk_flags": [
+        "High beta (3.54)",
+        "High vol regime (88%)"
+      ],
+      "pullback_quality": "",
+      "regime_score": 0.4547,
+      "narrative": "Elevated risk penalty (23.7 pts) \u2014 reduce size. Active flags: High beta (3.54), High vol regime (88%)."
+    },
+    "execution": {
+      "expected_spread_pct": 7.108e-05,
+      "expected_slippage_pct": 0.00520346,
+      "suggested_adv_pct": 0.5,
+      "reference_adv": 5625732.0,
+      "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.05 bps (spread 0.01 + slippage 0.52 bps one-way)."
+    },
+    "catalysts": {
+      "volume_zscore": 0.0,
+      "abnormal_volume": false,
+      "sector_move_proxy": false,
+      "news_proxy_active": false,
+      "note": "No abnormal catalyst proxy detected."
+    },
+    "checklist": {
+      "items": [
+        "Conviction label: Avoid",
+        "Regime: BULLISH",
+        "\u2717 Exit or avoid position",
+        "\u2717 Re-evaluate after next scoring run"
+      ],
+      "n_items": 4
+    },
+    "appendix": {
+      "ticker": "TD.TO",
+      "run_id": "audit",
+      "scoring_version": "3.1.0",
+      "report_date": "2026-04-24",
+      "peer_tickers": [],
+      "raw_exposures": {
+        "technical_score": 18.74,
+        "fundamental_score": 73.75,
+        "risk_penalty": 23.67,
+        "vo_score": null,
+        "alpha_used": 0.5127
+      }
+    }
+  }
+}

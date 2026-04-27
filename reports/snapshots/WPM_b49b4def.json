@@ -1,0 +1,117 @@
+{
+  "ticker": "WPM",
+  "run_id": "b49b4def",
+  "scoring_version": "3.1.0",
+  "generated_at": "2026-04-24T20:30:20.806247+00:00",
+  "sections": {
+    "executive_summary": {
+      "label": "Watch",
+      "color": "#ffd740",
+      "smoothed_conviction": 53.02,
+      "raw_conviction": 53.92,
+      "alpha_used": 0.35,
+      "regime": "BULLISH",
+      "narrative": "Conviction score 53.0 \u2192 <strong>Watch</strong>. Regime: BULLISH. Smoothing alpha: 0.350. Mixed signals; reduce size or wait for better entry."
+    },
+    "top_drivers": {
+      "technical_score": 52.5,
+      "fundamental_score": 72.46,
+      "risk_penalty": 8.22,
+      "value_opportunity_score": 8.4,
+      "technical_pct": 39.4,
+      "fundamental_pct": 54.3,
+      "vo_pct": 6.3,
+      "top_contributors": [
+        "tech:breakout:1.00",
+        "tech:trend:0.50",
+        "fund:margin:1.00"
+      ]
+    },
+    "data_quality": {
+      "overall_quality": 0.95,
+      "quality_label": "Good",
+      "passes_threshold": true,
+      "timestamp": "2026-04-24T20:30:20.805934+00:00"
+    },
+    "fundamental": {
+      "fundamental_score": 72.46,
+      "peer_tickers": [],
+      "peer_rank": null,
+      "metrics_rows": [
+        [
+          "Fundamental Score",
+          72.46
+        ],
+        [
+          "Peer Group Size",
+          0
+        ],
+        [
+          "P/E (trailing)",
+          43.69
+        ],
+        [
+          "PEG Ratio",
+          0.43
+        ]
+      ]
+    },
+    "technical": {
+      "technical_score": 52.5,
+      "price": null,
+      "ema20": null,
+      "ema50": null,
+      "ema200": null,
+      "rsi": NaN,
+      "macd_hist": null,
+      "volume_zscore": -2.0,
+      "breakout_distance_pct": null,
+      "sparkline_values": [],
+      "narrative": "RSI nan is neutral."
+    },
+    "risk_profile": {
+      "risk_penalty": 8.22,
+      "risk_flags": [],
+      "pullback_quality": "moderate_pullback",
+      "regime_score": 0.0,
+      "narrative": "Moderate risk penalty (8.2 pts)."
+    },
+    "execution": {
+      "expected_spread_pct": 0.0001,
+      "expected_slippage_pct": 0.00520346,
+      "suggested_adv_pct": 0.5,
+      "reference_adv": 1000000.0,
+      "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.06 bps (spread 0.01 + slippage 0.52 bps one-way)."
+    },
+    "catalysts": {
+      "volume_zscore": -2.0,
+      "abnormal_volume": false,
+      "sector_move_proxy": false,
+      "news_proxy_active": false,
+      "note": "No abnormal catalyst proxy detected."
+    },
+    "checklist": {
+      "items": [
+        "Conviction label: Watch",
+        "Regime: BULLISH",
+        "\u25e6 Wait for conviction > 60 before adding",
+        "\u25e6 Reduce position if held; do not add"
+      ],
+      "n_items": 4
+    },
+    "appendix": {
+      "ticker": "WPM",
+      "run_id": "b49b4def",
+      "scoring_version": "3.1.0",
+      "report_date": "2026-04-24",
+      "peer_tickers": [],
+      "raw_exposures": {
+        "technical_score": 52.5,
+        "fundamental_score": 72.46,
+        "risk_penalty": 8.22,
+        "vo_score": 8.4,
+        "alpha_used": null
+      }
+    }
+  }
+}

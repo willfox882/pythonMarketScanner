@@ -1,0 +1,245 @@
+# claude.mb — Personal Quant Platform Context File
+# READ THIS FIRST before touching any source file.
+# Last updated: 2026-04-24
+
+## 1. REPO LAYOUT
+
+```
+C:\Users\willf\AppData\Local\Python\Scripts\
+├── swing_scanner.py          # entry point for daily pipeline
+├── swing_scanner.log
+├── claude.mb                 # ← this file
+├── dashboard.py              # desktop app entry point
+├── deploy_plan.txt           # rollout documentation (DO NOT EXECUTE)
+├── reports/                  # daily HTML reports
+├── backtest/                 # NEW: backtest package (simulation only)
+│   ├── __init__.py
+│   ├── execution_model.py
+│   └── engine.py
+├── dashboard/                # NEW: plot utilities
+│   └── plot_utils.py
+├── tests/                    # NEW: root-level pytest suite
+│   ├── __init__.py
+│   ├── run_all_tests.sh
+│   ├── test_data_providers.py
+│   ├── test_history_store.py
+│   ├── test_peer_group.py
+│   ├── test_normalization.py
+│   ├── test_factor_engine.py
+│   ├── test_risk_model.py
+│   ├── test_regime.py
+│   ├── test_smoothing.py
+│   ├── test_value_opportunity.py
+│   ├── test_execution_model.py
+│   ├── test_monitoring.py
+│   ├── test_versioning.py
+│   ├── test_plot_labels.py
+│   └── test_integration_basic.py
+└── swing_pkg/                # core research engine package
+    ├── __init__.py
+    ├── main.py
+    ├── config.yaml
+    ├── cache.py
+    ├── data_fetcher.py       # MODIFIED: ProviderChain integration + TTL + data_quality
+    ├── data_providers.py     # NEW: BaseProvider, YFinanceProvider, TiingoProvider, ProviderChain
+    ├── normalization.py      # NEW: winsorize, rank_percentile, zscore_with_nan
+    ├── value_opportunity.py  # NEW: gated VO with volume_zscore + news_proxy
+    ├── monitoring.py         # NEW: data quality, IC rolling, conviction drift alerts
+    ├── versioning.py         # NEW: scoring_version constant + audit record
+    ├── technical_engine.py
+    ├── fundamental_engine.py # MODIFIED: build_dynamic_peer_group + shrinkage
+    ├── risk_engine.py        # MODIFIED: RiskModel logistic penalty + RISK_MODEL_ENABLED toggle
+    ├── scoring_engine.py     # MODIFIED: compute_alpha + new smoothing
+    ├── macro_engine.py       # MODIFIED: regime_score() continuous tanh output
+    ├── factor_engine.py      # MODIFIED: Ridge regression + cond check + PCA fallback
+    ├── history_store.py      # MODIFIED: append_conviction_snapshot + init_smoothed + migration
+    ├── classification.py
+    ├── report_builder.py
+    ├── email_client.py
+    ├── backtest.py
+    ├── portfolio_engine.py
+    ├── options_engine.py
+    ├── journal.py
+    ├── alerts.py
+    ├── performance_attribution.py
+    ├── position_sizing.py
+    ├── execution_engine.py
+    ├── basket_engine.py
+    ├── conviction_trends.py
+    ├── forecast_engine.py
+    └── requirements.txt
+```
+
+## 2. SCORING VERSION HISTORY
+
+| Version | Date       | Notes |
+|---------|------------|-------|
+| 1.0.0   | 2026-01-01 | Initial scoring engine |
+| 2.0.0   | 2026-04-15 | VO bonus, smoothing EMA, regime multipliers |
+| 3.0.0   | 2026-04-23 | Production scoring overhaul (this session) |
+| 3.1.0   | 2026-04-24 | Next-phase add-ons: paperback harness, deep-dive reports, UI hooks, acceptance monitoring, attribution, QOL |
+| 3.2.0   | 2026-04-24 | Pipeline stability & determinism fixes |
+| 3.3.0   | 2026-04-24 | Options crash fix, UI report button, embedded email reports (this session) |
+| 3.3.1   | 2026-04-24 | Restore correct deep-dive autogen pipeline; remove Gemini <details> regression; deterministic {TICKER}_{RUNID} filenames; Expand Report button; dashboard ticker_card |
+
+**Current scoring_version: 3.3.1**
+
+## 9. DIAGNOSTICS & FIXES PLAN (scoring_version 3.2.8)
+
+### Mandatory Safety Statement
+**This run is for DIAGNOSTICS + FIXES only. No trading or paper trading will be executed.**
+
+### Phase 1 — Diagnostic Instrumentation (New Modules)
+
+| # | Module | Files | Status |
+|---|--------|-------|--------|
+| 1 | Scoring Audit | diagnostics/scoring_audit.py | ✓ |
+| 2 | Consistency Test | diagnostics/consistency_test.py | ✓ |
+| 3 | Audit Tests | tests/test_scoring_audit.py | ✓ |
+| 4 | Consistency Tests | tests/test_consistency.py | ✓ |
+
+### Phase 2 — Fix Non-Determinism
+
+| # | Module | Files | Status |
+|---|--------|-------|--------|
+| 5 | Data Provider Chain | swing_pkg/data_providers.py | ✓ |
+| 6 | Peer Group Stability | swing_pkg/fundamental_engine.py | ✓ |
+| 7 | Smoothing Init | swing_pkg/history_store.py | ✓ |
+
+| 8 | Risk Model Stability | swing_pkg/risk_engine.py | ✓ |
+| 9 | Factor Regression | swing_pkg/factor_engine.py | ✓ |
+
+### Phase 3 — Fix Deep-Dive Report Generation
+
+| # | Module | Files | Status |
+|---|--------|-------|--------|
+| 10 | Snapshot Pathing | reports/deep_dive.py | ✓ |
+| 11 | Email Integration | email_templates/report_email.py | ✓ |
+
+
+### Phase 4 — Final Validation
+
+| # | Module | Files | Status |
+|---|--------|-------|--------|
+| 12 | Pipeline Stability | tests/test_full_pipeline_stability.py | ☐ |
+
+### Test Plan (3.2.0)
+- `tests/test_scoring_audit.py`: Verify all audit fields are captured and logged.
+- `tests/test_consistency.py`: Verify two-pass identity on identical data.
+- `tests/test_data_determinism.py`: Verify deterministic field ordering and coercion.
+- `tests/test_peer_determinism.py`: Verify deterministic peer sorting and shrinkage.
+- `tests/test_smoothing_init.py`: Verify deterministic initialization from history.
+- `tests/test_risk_determinism.py`: Verify deterministic risk penalty calculation.
+- `tests/test_factor_determinism.py`: Verify deterministic regression with fixed SVD seed.
+- `tests/test_deep_dive_write.py`: Verify HTML/JSON snapshot persistence.
+- `tests/test_full_pipeline_stability.py`: End-to-end deterministic check.
+
+### Updated Repo Layout (additions only)
+```
+├── diagnostics/
+│   ├── __init__.py
+│   ├── scoring_audit.py      # detailed per-ticker scoring breakdown
+│   └── consistency_test.py    # multi-pass identity verification
+```
+
+
+## 3b. PREVIOUS SCORING SESSION PLAN (scoring_version 3.0.0)
+
+### Module Implementation Order
+
+| # | Module | Files | Status |
+|---|--------|-------|--------|
+| 2 | Data Provider Chain | data_providers.py, data_fetcher.py | ☐ |
+| 3 | History Store Fixes | history_store.py | ☐ |
+| 4 | Dynamic Peer Groups | fundamental_engine.py | ☐ |
+| 5 | Robust Normalization | normalization.py | ☐ |
+| 6 | Regression Stability | factor_engine.py | ☐ |
+| 7 | Risk Penalty Model | risk_engine.py | ☐ |
+| 8 | Continuous Regime Score | macro_engine.py | ☐ |
+| 9 | Smoothing Alpha Function | scoring_engine.py | ☐ |
+| 10 | Value Opportunity Gating | value_opportunity.py | ☐ |
+| 11 | Slippage & Execution | backtest/execution_model.py, backtest/engine.py | ☐ |
+| 12 | Monitoring & Metrics | monitoring.py | ☐ |
+| 13 | Versioning & Audit | versioning.py | ☐ |
+| 14 | Plot Axis Units | dashboard/plot_utils.py | ☐ |
+| 15 | Test Suite & CI | tests/run_all_tests.sh, test_integration_basic.py | ☐ |
+
+### Test Plan
+
+Each module ships with a pytest-style test file under `tests/`.
+Run all: `bash tests/run_all_tests.sh` (exits nonzero on failure).
+
+Key acceptance thresholds tested deterministically:
+- data_quality.overall >= 0.8 for >95% tickers daily
+- rolling 30d IC median > 0.02; 90d IC median > 0.01
+- daily median abs change in smoothed conviction < 6 pts
+- smoothing: |1d| > 5% → alpha >= 0.5; |1d| < 0.5% → alpha <= 0.2
+
+### MANDATORY SAFETY STATEMENT
+
+**Claude will NOT execute any trading, paper trading, or canary live deployment.**
+**`deploy_plan.txt` is documentation only and must not be executed by Claude.**
+
+## 4. EXISTING ENGINE DATA FLOW
+
+```
+config.yaml
+    │
+    ▼
+ProviderChain (data_providers.py) ──► MarketDataFetcher (data_fetcher.py, TTL-aware)
+    │ FetchResult(ticker, history_df, info_dict, financials, data_quality)
+    ├──► TechnicalEngine  → TechnicalResult(score, contributors, metrics dict)
+    ├──► FundamentalEngine→ FundamentalResult(score, contributors, metrics dict) [dynamic peers]
+    ├──► RiskEngine       → RiskResult(penalty, flags, metrics dict) [logistic model]
+    ├──► MacroEngine      → regime_score (continuous [-1,1])
+    │
+    ▼
+ScoringEngine → ConvictionScore(raw, smoothed, compute_alpha-based EMA)
+    │
+    ├──► ValueOpportunity (gated: volume_zscore < -1.0 and news_proxy == False)
+    ├──► HistoryStore.append_conviction_snapshot()
+    ├──► MonitoringEngine.monitoring_report()
+    └──► VersioningEngine.record_model_metadata()
+```
+
+## 5. DETERMINISTIC FORMULAS (v3.0.0)
+
+- **Per-field quality:** quality_f = 1 - (#missing_providers_for_field / #providers). overall = min_f quality_f.
+- **Winsorize:** lower=0.005, upper=0.995.
+- **Rank percentile:** average ranks for ties → map to [0,1].
+- **Zscore:** z = (x - median) / (1.4826 * MAD); if MAD==0 use std with eps=1e-8.
+- **Ridge:** default lambda=1.0; cond threshold=1000; PCA retain 95% variance; seed=42.
+- **Risk logistic:** s = w0 + w1*beta + w2*leverage + w3*(order_size/adv) + w4*vol + w5*gap + w6*(1/(1+exp(-dte/10))); penalty = cap * sigmoid(s). Defaults: w0=-2.0,w1=0.8,w2=0.6,w3=1.2,w4=0.5,w5=0.7,w6=0.4,cap=25.
+- **Regime score:** r = tanh(sum_i alpha_i * s_i), alpha=[0.4,0.25,-0.2,-0.15].
+- **Smoothing alpha:** clip(sigmoid(a0+a1*|ret1d|+a2*risk_penalty+a3*|regime_score|),0.05,0.95). Defaults: a0=-1.2,a1=8.0,a2=0.06,a3=-0.8.
+- **VO gate:** volume_zscore < -1.0 AND news_proxy == False.
+- **Execution:** spread=base_spread+k/sqrt(ADV); slippage=impact_coeff*(order_size/ADV)^0.6*vol.
+
+## 6. PREVIOUS ARCHITECTURE NOTES
+
+(See prior claude.mb sections — all Phase 1–10 and V2 complete)
+
+- GUI: PyQt6. Charts: matplotlib.
+- BackendBridge is the ONLY coupling point between UI and engine.
+- SQLite for journal and history; CSV for portfolio.
+- Options math: Black-Scholes (scipy.stats.norm).
+- Daily pipeline: swing_scanner.py (independently runnable).
+
+## 7. HOW TO RUN
+
+```bash
+# Daily pipeline (unchanged)
+python swing_scanner.py
+
+# Dashboard
+python dashboard.py
+
+# Tests
+bash tests/run_all_tests.sh
+```
+
+## 8. DEPENDENCIES (updated)
+
+Added for v3.0.0:
+- scikit-learn>=1.3.0 (Ridge regression, PCA)
+- scipy>=1.11.0 (sigmoid, stats)

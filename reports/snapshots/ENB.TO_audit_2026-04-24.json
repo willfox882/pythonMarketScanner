@@ -1,0 +1,142 @@
+{
+  "ticker": "ENB.TO",
+  "run_id": "audit",
+  "scoring_version": "3.1.0",
+  "generated_at": "2026-04-24T19:53:53.195341+00:00",
+  "sections": {
+    "executive_summary": {
+      "label": "Sell",
+      "color": "#ff6d00",
+      "smoothed_conviction": 41.27,
+      "raw_conviction": 41.27,
+      "alpha_used": 0.4125,
+      "regime": "BULLISH",
+      "narrative": "Conviction score 41.3 \u2192 <strong>Sell</strong>. Regime: BULLISH. Smoothing alpha: 0.412. Unfavourable risk/reward; avoid new positions."
+    },
+    "top_drivers": {
+      "technical_score": 69.09,
+      "fundamental_score": 66.54,
+      "risk_penalty": 19.02,
+      "value_opportunity_score": 0.0,
+      "technical_pct": 50.9,
+      "fundamental_pct": 49.1,
+      "vo_pct": 0.0,
+      "top_contributors": []
+    },
+    "data_quality": {
+      "overall_quality": 1.0,
+      "quality_label": "Good",
+      "passes_threshold": true,
+      "timestamp": "2026-04-24T19:53:53.195049+00:00"
+    },
+    "fundamental": {
+      "fundamental_score": 66.54,
+      "peer_tickers": [],
+      "peer_rank": null,
+      "metrics_rows": [
+        [
+          "Fundamental Score",
+          66.54
+        ],
+        [
+          "Peer Group Size",
+          0
+        ],
+        [
+          "P/E (trailing)",
+          22.33
+        ],
+        [
+          "PEG Ratio",
+          5.71
+        ],
+        [
+          "Revenue Growth (1Y)",
+          "5.9%"
+        ],
+        [
+          "Profit Margin",
+          "11.5%"
+        ]
+      ]
+    },
+    "technical": {
+      "technical_score": 69.09,
+      "price": 103.53,
+      "ema20": 100.9981,
+      "ema50": 99.4518,
+      "ema200": 91.7135,
+      "rsi": 77.41,
+      "macd_hist": 0.3464,
+      "volume_zscore": -1.396,
+      "breakout_distance_pct": -1.32,
+      "sparkline_values": [
+        93.0311,
+        92.8234,
+        95.3843,
+        96.3038,
+        96.5411,
+        96.64,
+        97.17,
+        98.62,
+        99.74,
+        100.85,
+        101.67,
+        102.62,
+        103.43,
+        102.79,
+        104.92,
+        104.89,
+        103.78,
+        102.77,
+        102.72,
+        103.53
+      ],
+      "narrative": "RSI 77 is overbought \u2014 risk of short-term reversal. Price above all major EMAs \u2014 strong uptrend."
+    },
+    "risk_profile": {
+      "risk_penalty": 19.02,
+      "risk_flags": [],
+      "pullback_quality": "",
+      "regime_score": 0.4474,
+      "narrative": "Elevated risk penalty (19.0 pts) \u2014 reduce size."
+    },
+    "execution": {
+      "expected_spread_pct": 6.721e-05,
+      "expected_slippage_pct": 0.00520346,
+      "suggested_adv_pct": 0.5,
+      "reference_adv": 8442377.0,
+      "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.05 bps (spread 0.01 + slippage 0.52 bps one-way)."
+    },
+    "catalysts": {
+      "volume_zscore": 0.0,
+      "abnormal_volume": false,
+      "sector_move_proxy": false,
+      "news_proxy_active": false,
+      "note": "No abnormal catalyst proxy detected."
+    },
+    "checklist": {
+      "items": [
+        "Conviction label: Sell",
+        "Regime: BULLISH",
+        "\u2717 Exit or avoid position",
+        "\u2717 Re-evaluate after next scoring run"
+      ],
+      "n_items": 4
+    },
+    "appendix": {
+      "ticker": "ENB.TO",
+      "run_id": "audit",
+      "scoring_version": "3.1.0",
+      "report_date": "2026-04-24",
+      "peer_tickers": [],
+      "raw_exposures": {
+        "technical_score": 69.09,
+        "fundamental_score": 66.54,
+        "risk_penalty": 19.02,
+        "vo_score": null,
+        "alpha_used": 0.4125
+      }
+    }
+  }
+}
