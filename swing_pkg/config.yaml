@@ -423,3 +423,10 @@ dashboard:
   portfolio_file: portfolio.csv # relative to Scripts dir
   journal_db: journal.db        # SQLite trade journal (PHASE 6)
   history_db: history.db        # SQLite daily snapshots (PHASE 9)
+
+# Added for T007-T020
+USE_LLM: false
+DEEP_DIVE_TOP_N: 10
+REPORT_OUT_DIR: reports/snapshots
+EMAIL_OUTBOX_DIR: outbox
+ACCEPTANCE_IC_THRESHOLD: 0.02

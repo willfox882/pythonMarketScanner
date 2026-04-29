@@ -1,0 +1,148 @@
+{
+  "ticker": "MSFT",
+  "run_id": "20260429_190738",
+  "scoring_version": "3.1.0",
+  "generated_at": "2026-04-29T19:07:38.617745+00:00",
+  "sections": {
+    "executive_summary": {
+      "label": "Sell",
+      "color": "#ff6d00",
+      "smoothed_conviction": 41.33,
+      "raw_conviction": 42.9,
+      "alpha_used": 0.35,
+      "regime": "UNKNOWN",
+      "narrative": "Conviction score 41.3 \u2192 <strong>Sell</strong>. Regime: UNKNOWN. Smoothing alpha: 0.350. Unfavourable risk/reward; avoid new positions."
+    },
+    "top_drivers": {
+      "technical_score": 50.0,
+      "fundamental_score": 50.0,
+      "risk_penalty": 15.89,
+      "value_opportunity_score": 0.0,
+      "technical_pct": 50.0,
+      "fundamental_pct": 50.0,
+      "vo_pct": 0.0,
+      "top_contributors": [
+        "tech:volatility:0.91",
+        "tech:breakout:0.86",
+        "fund:margin:1.00"
+      ]
+    },
+    "data_quality": {
+      "overall_quality": 1.0,
+      "quality_label": "Good",
+      "passes_threshold": true,
+      "timestamp": "2026-04-29T19:07:38.617250+00:00"
+    },
+    "fundamental": {
+      "fundamental_score": 50.0,
+      "peer_tickers": [],
+      "peer_rank": null,
+      "metrics_rows": [
+        [
+          "Fundamental Score",
+          50.0
+        ],
+        [
+          "Peer Group Size",
+          0
+        ],
+        [
+          "P/E (trailing)",
+          26.56
+        ],
+        [
+          "PEG Ratio",
+          1.34
+        ],
+        [
+          "Revenue Growth (1Y)",
+          "16.7%"
+        ],
+        [
+          "Profit Margin",
+          "39.0%"
+        ]
+      ]
+    },
+    "technical": {
+      "technical_score": 50.0,
+      "price": 424.12,
+      "ema20": 408.9846,
+      "ema50": 406.5397,
+      "ema200": 439.3114,
+      "rsi": 73.31,
+      "macd_hist": 3.1562,
+      "volume_zscore": -1.659,
+      "breakout_distance_pct": -2.03,
+      "sparkline_values": [
+        369.37,
+        373.46,
+        372.88,
+        372.29,
+        374.33,
+        373.07,
+        370.87,
+        384.37,
+        393.11,
+        411.22,
+        420.26,
+        422.79,
+        418.07,
+        424.16,
+        432.92,
+        415.75,
+        424.62,
+        424.82,
+        429.25,
+        424.12
+      ],
+      "narrative": "RSI 73 is overbought \u2014 risk of short-term reversal."
+    },
+    "risk_profile": {
+      "risk_penalty": 15.89,
+      "risk_flags": [
+        "Earnings in 0d"
+      ],
+      "pullback_quality": "healthy_pullback",
+      "regime_score": 0.0,
+      "narrative": "Elevated risk penalty (15.9 pts) \u2014 reduce size. Active flags: Earnings in 0d."
+    },
+    "execution": {
+      "expected_spread_pct": 5.83e-05,
+      "expected_slippage_pct": 0.00520346,
+      "suggested_adv_pct": 0.5,
+      "reference_adv": 36251950.0,
+      "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.05 bps (spread 0.01 + slippage 0.52 bps one-way)."
+    },
+    "catalysts": {
+      "volume_zscore": 0.0,
+      "abnormal_volume": false,
+      "sector_move_proxy": false,
+      "news_proxy_active": false,
+      "note": "No abnormal catalyst proxy detected."
+    },
+    "checklist": {
+      "items": [
+        "Conviction label: Sell",
+        "Regime: UNKNOWN",
+        "\u2717 Exit or avoid position",
+        "\u2717 Re-evaluate after next scoring run"
+      ],
+      "n_items": 4
+    },
+    "appendix": {
+      "ticker": "MSFT",
+      "run_id": "20260429_190738",
+      "scoring_version": "3.1.0",
+      "report_date": "2026-04-29",
+      "peer_tickers": [],
+      "raw_exposures": {
+        "technical_score": null,
+        "fundamental_score": null,
+        "risk_penalty": 15.89,
+        "vo_score": 0.0,
+        "alpha_used": null
+      }
+    }
+  }
+}

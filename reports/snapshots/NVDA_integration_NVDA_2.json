@@ -2,38 +2,38 @@
   "ticker": "NVDA",
   "run_id": "integration_NVDA_2",
   "scoring_version": "3.1.0",
-  "generated_at": "2026-04-24T23:46:13.604538+00:00",
+  "generated_at": "2026-04-29T19:49:12.675438+00:00",
   "sections": {
     "executive_summary": {
       "label": "Sell",
       "color": "#ff6d00",
-      "smoothed_conviction": 44.38313457959731,
-      "raw_conviction": 62.42564341230533,
-      "alpha_used": 0.23746932387116157,
+      "smoothed_conviction": 40.933430154452005,
+      "raw_conviction": 62.005210707824446,
+      "alpha_used": 0.11485873945860395,
       "regime": "BEARISH",
-      "narrative": "Conviction score 44.4 \u2192 <strong>Sell</strong>. Regime: BEARISH. Smoothing alpha: 0.237. Unfavourable risk/reward; avoid new positions."
+      "narrative": "Conviction score 40.9 \u2192 <strong>Sell</strong>. Regime: BEARISH. Smoothing alpha: 0.115. Unfavourable risk/reward; avoid new positions."
     },
     "top_drivers": {
-      "technical_score": 56.67,
-      "fundamental_score": 54.34,
-      "risk_penalty": 7.09,
-      "value_opportunity_score": 4.22,
-      "technical_pct": 49.2,
-      "fundamental_pct": 47.2,
-      "vo_pct": 3.7,
+      "technical_score": 44.99,
+      "fundamental_score": 40.09,
+      "risk_penalty": 4.69,
+      "value_opportunity_score": 4.4,
+      "technical_pct": 50.3,
+      "fundamental_pct": 44.8,
+      "vo_pct": 4.9,
       "top_contributors": [
         "tech:rsi",
         "fund:pe_percentile"
       ]
     },
     "data_quality": {
-      "overall_quality": 0.9465,
-      "quality_label": "Good",
+      "overall_quality": 0.8506,
+      "quality_label": "Fair",
       "passes_threshold": true,
-      "timestamp": "2026-04-24T23:46:13.604371+00:00"
+      "timestamp": "2026-04-29T19:49:12.674868+00:00"
     },
     "fundamental": {
-      "fundamental_score": 54.34,
+      "fundamental_score": 40.09,
       "peer_tickers": [
         "AAPL",
         "MSFT",
@@ -43,7 +43,7 @@
       "metrics_rows": [
         [
           "Fundamental Score",
-          54.34
+          40.09
         ],
         [
           "Peer Group Size",
@@ -52,7 +52,7 @@
       ]
     },
     "technical": {
-      "technical_score": 56.67479536255337,
+      "technical_score": 44.98501779396916,
       "price": 157.8755,
       "ema20": 156.3836,
       "ema50": 154.2617,
@@ -86,11 +86,11 @@
       "narrative": "RSI 58 is neutral."
     },
     "risk_profile": {
-      "risk_penalty": 7.094644710992051,
+      "risk_penalty": 4.6850289530043545,
       "risk_flags": [],
       "pullback_quality": "",
-      "regime_score": -0.34688940809236823,
-      "narrative": "Moderate risk penalty (7.1 pts)."
+      "regime_score": 0.395960263778543,
+      "narrative": "Risk profile is clean."
     },
     "execution": {
       "expected_spread_pct": 0.0001,
@@ -120,18 +120,18 @@
       "ticker": "NVDA",
       "run_id": "integration_NVDA_2",
       "scoring_version": "3.1.0",
-      "report_date": "2026-04-24",
+      "report_date": "2026-04-29",
       "peer_tickers": [
         "AAPL",
         "MSFT",
         "TSLA"
       ],
       "raw_exposures": {
-        "technical_score": 56.67479536255337,
-        "fundamental_score": 54.34206327989817,
-        "risk_penalty": 7.094644710992051,
-        "vo_score": 4.2157450727281,
-        "alpha_used": 0.23746932387116157
+        "technical_score": 44.98501779396916,
+        "fundamental_score": 40.092917996399656,
+        "risk_penalty": 4.6850289530043545,
+        "vo_score": 4.3973167199236585,
+        "alpha_used": 0.11485873945860395
       }
     }
   }

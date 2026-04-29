@@ -2,24 +2,24 @@
   "ticker": "TD.TO",
   "run_id": "audit",
   "scoring_version": "3.1.0",
-  "generated_at": "2026-04-24T23:46:10.911928+00:00",
+  "generated_at": "2026-04-29T19:49:01.038435+00:00",
   "sections": {
     "executive_summary": {
-      "label": "Avoid",
-      "color": "#ff1744",
-      "smoothed_conviction": 15.95,
-      "raw_conviction": 15.95,
-      "alpha_used": 0.5127,
+      "label": "Watch",
+      "color": "#ffd740",
+      "smoothed_conviction": 50.02,
+      "raw_conviction": 50.02,
+      "alpha_used": 0.3454,
       "regime": "BULLISH",
-      "narrative": "Conviction score 15.9 \u2192 <strong>Avoid</strong>. Regime: BULLISH. Smoothing alpha: 0.513. Unfavourable risk/reward; avoid new positions."
+      "narrative": "Conviction score 50.0 \u2192 <strong>Watch</strong>. Regime: BULLISH. Smoothing alpha: 0.345. Mixed signals; reduce size or wait for better entry."
     },
     "top_drivers": {
-      "technical_score": 18.74,
-      "fundamental_score": 73.75,
-      "risk_penalty": 23.67,
+      "technical_score": 56.92,
+      "fundamental_score": 74.99,
+      "risk_penalty": 11.03,
       "value_opportunity_score": 0.0,
-      "technical_pct": 20.3,
-      "fundamental_pct": 79.7,
+      "technical_pct": 43.2,
+      "fundamental_pct": 56.8,
       "vo_pct": 0.0,
       "top_contributors": []
     },
@@ -27,16 +27,16 @@
       "overall_quality": 1.0,
       "quality_label": "Good",
       "passes_threshold": true,
-      "timestamp": "2026-04-24T23:46:10.911640+00:00"
+      "timestamp": "2026-04-29T19:49:01.037848+00:00"
     },
     "fundamental": {
-      "fundamental_score": 73.75,
+      "fundamental_score": 74.99,
       "peer_tickers": [],
       "peer_rank": null,
       "metrics_rows": [
         [
           "Fundamental Score",
-          73.75
+          74.99
         ],
         [
           "Peer Group Size",
@@ -44,7 +44,7 @@
         ],
         [
           "P/E (trailing)",
-          11.63
+          11.6
         ],
         [
           "PEG Ratio",
@@ -61,54 +61,51 @@
       ]
     },
     "technical": {
-      "technical_score": 18.74,
-      "price": 2.41,
-      "ema20": 2.4651,
-      "ema50": 2.643,
-      "ema200": 4.2046,
-      "rsi": 56.88,
-      "macd_hist": 0.0434,
-      "volume_zscore": -1.057,
-      "breakout_distance_pct": -11.4,
+      "technical_score": 56.92,
+      "price": 64.53,
+      "ema20": 62.9367,
+      "ema50": 61.4718,
+      "ema200": 51.7997,
+      "rsi": 53.97,
+      "macd_hist": -0.0076,
+      "volume_zscore": -1.666,
+      "breakout_distance_pct": -5.42,
       "sparkline_values": [
-        2.24,
-        2.17,
-        2.37,
-        2.02,
-        2.11,
-        2.19,
-        2.15,
-        2.27,
-        2.1,
-        2.16,
-        2.33,
-        2.37,
-        2.64,
-        2.49,
-        2.56,
-        2.6,
-        2.58,
-        2.72,
-        2.47,
-        2.41
+        64.64,
+        66.15,
+        67.23,
+        68.23,
+        64.12,
+        63.14,
+        64.16,
+        64.68,
+        62.8,
+        62.91,
+        63.47,
+        58.81,
+        59.03,
+        60.55,
+        61.11,
+        62.21,
+        60.69,
+        61.43,
+        63.44,
+        64.53
       ],
-      "narrative": "RSI 57 is neutral. Price below all major EMAs \u2014 downtrend intact."
+      "narrative": "RSI 54 is neutral. Price above all major EMAs \u2014 strong uptrend."
     },
     "risk_profile": {
-      "risk_penalty": 23.67,
-      "risk_flags": [
-        "High beta (3.54)",
-        "High vol regime (88%)"
-      ],
+      "risk_penalty": 11.03,
+      "risk_flags": [],
       "pullback_quality": "",
-      "regime_score": 0.4547,
-      "narrative": "Elevated risk penalty (23.7 pts) \u2014 reduce size. Active flags: High beta (3.54), High vol regime (88%)."
+      "regime_score": 0.29809618458106546,
+      "narrative": "Moderate risk penalty (11.0 pts)."
     },
     "execution": {
-      "expected_spread_pct": 7.108e-05,
+      "expected_spread_pct": 7.114e-05,
       "expected_slippage_pct": 0.00520346,
       "suggested_adv_pct": 0.5,
-      "reference_adv": 5625732.0,
+      "reference_adv": 5594003.0,
       "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.05 bps (spread 0.01 + slippage 0.52 bps one-way)."
     },
     "catalysts": {
@@ -120,10 +117,10 @@
     },
     "checklist": {
       "items": [
-        "Conviction label: Avoid",
+        "Conviction label: Watch",
         "Regime: BULLISH",
-        "\u2717 Exit or avoid position",
-        "\u2717 Re-evaluate after next scoring run"
+        "\u25e6 Wait for conviction > 60 before adding",
+        "\u25e6 Reduce position if held; do not add"
       ],
       "n_items": 4
     },
@@ -131,14 +128,14 @@
       "ticker": "TD.TO",
       "run_id": "audit",
       "scoring_version": "3.1.0",
-      "report_date": "2026-04-24",
+      "report_date": "2026-04-29",
       "peer_tickers": [],
       "raw_exposures": {
-        "technical_score": 18.74,
-        "fundamental_score": 73.75,
-        "risk_penalty": 23.67,
+        "technical_score": 56.92,
+        "fundamental_score": 74.99,
+        "risk_penalty": 11.03,
         "vo_score": null,
-        "alpha_used": 0.5127
+        "alpha_used": 0.3454
       }
     }
   }

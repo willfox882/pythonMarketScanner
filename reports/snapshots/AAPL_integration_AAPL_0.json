@@ -2,48 +2,48 @@
   "ticker": "AAPL",
   "run_id": "integration_AAPL_0",
   "scoring_version": "3.1.0",
-  "generated_at": "2026-04-24T23:46:13.594844+00:00",
+  "generated_at": "2026-04-29T19:49:12.637883+00:00",
   "sections": {
     "executive_summary": {
       "label": "Buy",
       "color": "#69f0ae",
-      "smoothed_conviction": 72.6312842935991,
-      "raw_conviction": 78.69609869247435,
-      "alpha_used": 0.35087407343948174,
-      "regime": "BULLISH",
-      "narrative": "Conviction score 72.6 \u2192 <strong>Buy</strong>. Regime: BULLISH. Smoothing alpha: 0.351. Constructive setup; size per execution guidelines."
+      "smoothed_conviction": 64.47571826622215,
+      "raw_conviction": 45.11024149532803,
+      "alpha_used": 0.4211809006098812,
+      "regime": "CAUTION",
+      "narrative": "Conviction score 64.5 \u2192 <strong>Buy</strong>. Regime: CAUTION. Smoothing alpha: 0.421. Constructive setup; size per execution guidelines."
     },
     "top_drivers": {
-      "technical_score": 58.27,
-      "fundamental_score": 42.88,
-      "risk_penalty": 2.04,
-      "value_opportunity_score": 1.65,
-      "technical_pct": 56.7,
-      "fundamental_pct": 41.7,
-      "vo_pct": 1.6,
+      "technical_score": 43.82,
+      "fundamental_score": 52.69,
+      "risk_penalty": 6.99,
+      "value_opportunity_score": 4.89,
+      "technical_pct": 43.2,
+      "fundamental_pct": 52.0,
+      "vo_pct": 4.8,
       "top_contributors": [
         "tech:rsi",
         "fund:pe_percentile"
       ]
     },
     "data_quality": {
-      "overall_quality": 0.9287,
+      "overall_quality": 0.9286,
       "quality_label": "Good",
       "passes_threshold": true,
-      "timestamp": "2026-04-24T23:46:13.594665+00:00"
+      "timestamp": "2026-04-29T19:49:12.637391+00:00"
     },
     "fundamental": {
-      "fundamental_score": 42.88,
+      "fundamental_score": 52.69,
       "peer_tickers": [
         "MSFT",
         "NVDA",
         "TSLA"
       ],
-      "peer_rank": "5/5",
+      "peer_rank": "3/5",
       "metrics_rows": [
         [
           "Fundamental Score",
-          42.88
+          52.69
         ],
         [
           "Peer Group Size",
@@ -52,7 +52,7 @@
       ]
     },
     "technical": {
-      "technical_score": 58.27324156374197,
+      "technical_score": 43.81895031387423,
       "price": 157.8755,
       "ema20": 156.3836,
       "ema50": 154.2617,
@@ -86,11 +86,11 @@
       "narrative": "RSI 58 is neutral."
     },
     "risk_profile": {
-      "risk_penalty": 2.0443107233313897,
+      "risk_penalty": 6.993724468314908,
       "risk_flags": [],
       "pullback_quality": "",
-      "regime_score": -0.10259832339680108,
-      "narrative": "Risk profile is clean."
+      "regime_score": 0.4052272550557998,
+      "narrative": "Moderate risk penalty (7.0 pts)."
     },
     "execution": {
       "expected_spread_pct": 0.0001,
@@ -109,7 +109,7 @@
     "checklist": {
       "items": [
         "Conviction label: Buy",
-        "Regime: BULLISH",
+        "Regime: CAUTION",
         "\u2713 Enter/add at current price per execution guidelines",
         "\u2713 Set stop-loss at prior support",
         "\u2713 Set profit target at resistance or 1.5\u00d7 risk"
@@ -120,18 +120,18 @@
       "ticker": "AAPL",
       "run_id": "integration_AAPL_0",
       "scoring_version": "3.1.0",
-      "report_date": "2026-04-24",
+      "report_date": "2026-04-29",
       "peer_tickers": [
         "MSFT",
         "NVDA",
         "TSLA"
       ],
       "raw_exposures": {
-        "technical_score": 58.27324156374197,
-        "fundamental_score": 42.878441290943876,
-        "risk_penalty": 2.0443107233313897,
-        "vo_score": 1.654398656870781,
-        "alpha_used": 0.35087407343948174
+        "technical_score": 43.81895031387423,
+        "fundamental_score": 52.69205331623125,
+        "risk_penalty": 6.993724468314908,
+        "vo_score": 4.892941874955565,
+        "alpha_used": 0.4211809006098812
       }
     }
   }

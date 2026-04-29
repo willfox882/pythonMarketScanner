@@ -1,0 +1,29 @@
+{
+  "ticker": "AAPL",
+  "float_shares": 1000000,
+  "filings": [
+    {
+      "filer_name": "Alice Officer",
+      "is_officer": true,
+      "transactions": [
+        {"transaction_code": "P", "shares": 1000.0, "price_per_share": 100.0, "transaction_date": "2026-04-15"},
+        {"transaction_code": "S", "shares": 200.0, "price_per_share": 150.0, "transaction_date": "2026-04-16"},
+        {"transaction_code": "A", "shares": 5000.0, "price_per_share": 0.0, "transaction_date": "2026-04-17"}
+      ]
+    },
+    {
+      "filer_name": "Bob Director",
+      "is_director": true,
+      "transactions": [
+        {"transaction_code": "P", "shares": 500.0, "price_per_share": 120.0, "transaction_date": "2026-04-18"}
+      ]
+    },
+    {
+      "filer_name": "Charlie 10pct",
+      "is_10pct_owner": true,
+      "transactions": [
+        {"transaction_code": "P", "shares": 2000.0, "price_per_share": 110.0, "transaction_date": "2026-04-19"}
+      ]
+    }
+  ]
+}

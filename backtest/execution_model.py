@@ -95,3 +95,21 @@ def simulate_fill(
         fill_price=round(fill_price, 6),
         side=side,
     )
+def simulate_fill_dict(order_size: float, adv: float, volatility: float) -> dict:
+    if adv <= 0:
+        return {"slippage_bps": 0.0, "realized_cost": 0.0, "fill_pct": 0.0}
+    participation_rate = abs(order_size) / adv
+    impact_coeff = 0.5
+    slippage = impact_coeff * (participation_rate ** 0.6) * volatility
+    slippage_bps = slippage * 10000
+    realized_cost = abs(order_size) * slippage
+    max_participation = 0.2
+    if participation_rate > max_participation:
+        fill_pct = max_participation / participation_rate
+    else:
+        fill_pct = 1.0
+    return {
+        "slippage_bps": round(slippage_bps, 4),
+        "realized_cost": round(realized_cost, 4),
+        "fill_pct": round(fill_pct, 4)
+    }

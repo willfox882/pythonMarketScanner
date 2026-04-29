@@ -152,3 +152,37 @@ def generate_report_email(
     subject = f"[EquityScanner] {ticker} Deep Dive — {label} ({score:.1f}/100)"
 
     return {"subject": subject, "html_body": html_body, "text_body": text_body}
+
+def render_daily_email(results: list, template_vars: dict) -> str:
+    html = f"<html><body><h1>Daily Swing Scanner Brief</h1><p>Date: {template_vars.get('date', 'Today')}</p>"
+    html += "<table border='1'><tr>"
+    
+    columns = ["Ticker", "Price", "OptionsFlowScore", "EarningsScore", "InsiderScore", "SqueezeScore", "SpeculativeScore", "MacroRegime", "DeepDive"]
+    for col in columns:
+        html += f"<th>{col}</th>"
+    html += "</tr>"
+    
+    for row in results:
+        html += "<tr>"
+        html += f"<td>{row.get('ticker', '')}</td>"
+        html += f"<td>{row.get('price', '')}</td>"
+        
+        scores = row.get("scores", {})
+        html += f"<td>{scores.get('options_flow', '')}</td>"
+        html += f"<td>{scores.get('earnings', '')}</td>"
+        html += f"<td>{scores.get('insider', '')}</td>"
+        html += f"<td>{scores.get('squeeze', '')}</td>"
+        html += f"<td>{scores.get('speculative', '')}</td>"
+        
+        html += f"<td>{row.get('macro_regime', '')}</td>"
+        
+        deep_dive = row.get("deep_dive_path")
+        if deep_dive:
+            html += f"<td><a href='file://{deep_dive}'>View</a></td>"
+        else:
+            html += "<td>-</td>"
+            
+        html += "</tr>"
+        
+    html += "</table></body></html>"
+    return html

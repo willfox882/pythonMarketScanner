@@ -2,24 +2,24 @@
   "ticker": "AAPL",
   "run_id": "audit",
   "scoring_version": "3.1.0",
-  "generated_at": "2026-04-24T23:46:14.668116+00:00",
+  "generated_at": "2026-04-29T19:49:15.645474+00:00",
   "sections": {
     "executive_summary": {
       "label": "Sell",
       "color": "#ff6d00",
-      "smoothed_conviction": 38.25,
-      "raw_conviction": 38.25,
-      "alpha_used": 0.4915,
+      "smoothed_conviction": 35.58,
+      "raw_conviction": 35.58,
+      "alpha_used": 0.4773,
       "regime": "UNKNOWN",
-      "narrative": "Conviction score 38.2 \u2192 <strong>Sell</strong>. Regime: UNKNOWN. Smoothing alpha: 0.491. Unfavourable risk/reward; avoid new positions."
+      "narrative": "Conviction score 35.6 \u2192 <strong>Sell</strong>. Regime: UNKNOWN. Smoothing alpha: 0.477. Unfavourable risk/reward; avoid new positions."
     },
     "top_drivers": {
-      "technical_score": 70.96,
+      "technical_score": 65.78,
       "fundamental_score": 50.0,
-      "risk_penalty": 18.28,
+      "risk_penalty": 18.1,
       "value_opportunity_score": 0.0,
-      "technical_pct": 58.7,
-      "fundamental_pct": 41.3,
+      "technical_pct": 56.8,
+      "fundamental_pct": 43.2,
       "vo_pct": 0.0,
       "top_contributors": []
     },
@@ -27,7 +27,7 @@
       "overall_quality": 1.0,
       "quality_label": "Good",
       "passes_threshold": true,
-      "timestamp": "2026-04-24T23:46:14.667935+00:00"
+      "timestamp": "2026-04-29T19:49:15.644922+00:00"
     },
     "fundamental": {
       "fundamental_score": 50.0,
@@ -44,11 +44,11 @@
         ],
         [
           "P/E (trailing)",
-          34.31
+          34.2
         ],
         [
           "PEG Ratio",
-          2.46
+          2.44
         ],
         [
           "Revenue Growth (1Y)",
@@ -61,19 +61,16 @@
       ]
     },
     "technical": {
-      "technical_score": 70.96,
-      "price": 271.06,
-      "ema20": 264.0593,
-      "ema50": 261.6524,
-      "ema200": 251.9725,
-      "rsi": 62.01,
-      "macd_hist": 1.5284,
-      "volume_zscore": -0.413,
-      "breakout_distance_pct": -0.87,
+      "technical_score": 65.78,
+      "price": 269.93,
+      "ema20": 265.4683,
+      "ema50": 262.534,
+      "ema200": 252.6422,
+      "rsi": 60.31,
+      "macd_hist": 0.5916,
+      "volume_zscore": -2.103,
+      "breakout_distance_pct": -1.28,
       "sparkline_values": [
-        248.8,
-        246.63,
-        253.79,
         255.63,
         255.92,
         258.86,
@@ -90,24 +87,27 @@
         266.17,
         273.17,
         273.43,
-        271.06
+        271.06,
+        267.61,
+        270.71,
+        269.93
       ],
-      "narrative": "RSI 62 is neutral. Price above all major EMAs \u2014 strong uptrend."
+      "narrative": "RSI 60 is neutral. Price above all major EMAs \u2014 strong uptrend."
     },
     "risk_profile": {
-      "risk_penalty": 18.28,
+      "risk_penalty": 18.1,
       "risk_flags": [
-        "Earnings in 5d"
+        "Earnings in 1d"
       ],
       "pullback_quality": "",
       "regime_score": 0.0,
-      "narrative": "Elevated risk penalty (18.3 pts) \u2014 reduce size. Active flags: Earnings in 5d."
+      "narrative": "Elevated risk penalty (18.1 pts) \u2014 reduce size. Active flags: Earnings in 1d."
     },
     "execution": {
-      "expected_spread_pct": 5.736e-05,
+      "expected_spread_pct": 5.742e-05,
       "expected_slippage_pct": 0.00520346,
       "suggested_adv_pct": 0.5,
-      "reference_adv": 46152330.0,
+      "reference_adv": 45360691.0,
       "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.05 bps (spread 0.01 + slippage 0.52 bps one-way)."
     },
     "catalysts": {
@@ -130,14 +130,14 @@
       "ticker": "AAPL",
       "run_id": "audit",
       "scoring_version": "3.1.0",
-      "report_date": "2026-04-24",
+      "report_date": "2026-04-29",
       "peer_tickers": [],
       "raw_exposures": {
-        "technical_score": 70.96,
+        "technical_score": 65.78,
         "fundamental_score": 50.0,
-        "risk_penalty": 18.28,
+        "risk_penalty": 18.1,
         "vo_score": null,
-        "alpha_used": 0.4915
+        "alpha_used": 0.4773
       }
     }
   }

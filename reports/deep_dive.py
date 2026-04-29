@@ -411,6 +411,44 @@ def _html_appendix(sec: Dict) -> str:
 
 # ── Public API ────────────────────────────────────────────────────────
 
+def generate_memo(ticker: str, context: Dict[str, Any]) -> Dict[str, Any]:
+    """
+    Produce a deterministic HTML memo and return summary metadata.
+    
+    Sections: Thesis, Fundamentals, Technicals, Risk Scenarios, 
+              Execution Plan, Checklist.
+    Verdict: Buy/Hold/Sell/Watch based on numeric thresholds.
+    """
+    # Reuse the full report generation logic
+    report = generate_deep_dive(ticker, context)
+    
+    score = float(_safe_get(context, "smoothed_conviction", 50.0))
+    if score >= 70:
+        verdict = "Buy"
+    elif score >= 50:
+        verdict = "Watch"
+    elif score >= 30:
+        verdict = "Hold"
+    else:
+        verdict = "Sell"
+    
+    context_summary = {
+        "ticker": ticker,
+        "score": round(score, 2),
+        "verdict": verdict,
+        "technical_score": round(float(_safe_get(context, "technical_score", 50.0)), 2),
+        "fundamental_score": round(float(_safe_get(context, "fundamental_score", 50.0)), 2),
+        "risk_penalty": round(float(_safe_get(context, "risk_penalty", 0.0)), 2),
+        "timestamp": datetime.now(timezone.utc).isoformat()
+    }
+    
+    return {
+        "html_path": report.get("_saved_html"),
+        "json": context_summary,
+        "verdict": verdict
+    }
+
+
 def generate_deep_dive(
     ticker:  str,
     context: Dict[str, Any],

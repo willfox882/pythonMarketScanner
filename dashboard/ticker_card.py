@@ -97,3 +97,16 @@ def open_deep_dive(path: str) -> bool:
     """
     from ui_extensions.report_viewer import open_report
     return open_report(path)
+
+def render_ticker_card_dict(ticker_data: dict) -> dict:
+    ticker = ticker_data.get("ticker", "UNKNOWN")
+    price = ticker_data.get("price", 0.0)
+    scores = ticker_data.get("scores", {})
+    spec_score = scores.get("speculative", 0.0)
+    return {
+        "title": f"{ticker} Card",
+        "subtitle": f"Price: ${price:.2f}",
+        "speculative_score": round(spec_score, 2),
+        "deep_dive_link": ticker_data.get("deep_dive_path", ""),
+        "summary": f"{ticker} has a speculative score of {spec_score:.2f}."
+    }

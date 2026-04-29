@@ -2,24 +2,24 @@
   "ticker": "CNQ.TO",
   "run_id": "audit",
   "scoring_version": "3.1.0",
-  "generated_at": "2026-04-24T23:46:10.829719+00:00",
+  "generated_at": "2026-04-29T19:49:00.893011+00:00",
   "sections": {
     "executive_summary": {
       "label": "Watch",
       "color": "#ffd740",
-      "smoothed_conviction": 54.31,
-      "raw_conviction": 54.31,
-      "alpha_used": 0.3579,
+      "smoothed_conviction": 48.11,
+      "raw_conviction": 48.11,
+      "alpha_used": 0.3588,
       "regime": "BULLISH",
-      "narrative": "Conviction score 54.3 \u2192 <strong>Watch</strong>. Regime: BULLISH. Smoothing alpha: 0.358. Mixed signals; reduce size or wait for better entry."
+      "narrative": "Conviction score 48.1 \u2192 <strong>Watch</strong>. Regime: BULLISH. Smoothing alpha: 0.359. Mixed signals; reduce size or wait for better entry."
     },
     "top_drivers": {
-      "technical_score": 70.41,
-      "fundamental_score": 82.42,
-      "risk_penalty": 15.26,
+      "technical_score": 56.92,
+      "fundamental_score": 80.9,
+      "risk_penalty": 12.01,
       "value_opportunity_score": 0.0,
-      "technical_pct": 46.1,
-      "fundamental_pct": 53.9,
+      "technical_pct": 41.3,
+      "fundamental_pct": 58.7,
       "vo_pct": 0.0,
       "top_contributors": []
     },
@@ -27,16 +27,16 @@
       "overall_quality": 1.0,
       "quality_label": "Good",
       "passes_threshold": true,
-      "timestamp": "2026-04-24T23:46:10.829367+00:00"
+      "timestamp": "2026-04-29T19:49:00.892590+00:00"
     },
     "fundamental": {
-      "fundamental_score": 82.42,
+      "fundamental_score": 80.9,
       "peer_tickers": [],
       "peer_rank": null,
       "metrics_rows": [
         [
           "Fundamental Score",
-          82.42
+          80.9
         ],
         [
           "Peer Group Size",
@@ -44,7 +44,7 @@
         ],
         [
           "P/E (trailing)",
-          11.76
+          12.47
         ],
         [
           "PEG Ratio",
@@ -61,51 +61,53 @@
       ]
     },
     "technical": {
-      "technical_score": 70.41,
-      "price": 103.54,
-      "ema20": 100.9991,
-      "ema50": 99.4522,
-      "ema200": 91.7136,
-      "rsi": 77.42,
-      "macd_hist": 0.347,
-      "volume_zscore": -0.704,
-      "breakout_distance_pct": -1.32,
+      "technical_score": 56.92,
+      "price": 64.53,
+      "ema20": 62.9367,
+      "ema50": 61.4718,
+      "ema200": 51.7997,
+      "rsi": 53.97,
+      "macd_hist": -0.0076,
+      "volume_zscore": -1.666,
+      "breakout_distance_pct": -5.42,
       "sparkline_values": [
-        93.0311,
-        92.8234,
-        95.3843,
-        96.3038,
-        96.5411,
-        96.64,
-        97.17,
-        98.62,
-        99.74,
-        100.85,
-        101.67,
-        102.62,
-        103.43,
-        102.79,
-        104.92,
-        104.89,
-        103.78,
-        102.77,
-        102.72,
-        103.54
+        64.64,
+        66.15,
+        67.23,
+        68.23,
+        64.12,
+        63.14,
+        64.16,
+        64.68,
+        62.8,
+        62.91,
+        63.47,
+        58.81,
+        59.03,
+        60.55,
+        61.11,
+        62.21,
+        60.69,
+        61.43,
+        63.44,
+        64.53
       ],
-      "narrative": "RSI 77 is overbought \u2014 risk of short-term reversal. Price above all major EMAs \u2014 strong uptrend."
+      "narrative": "RSI 54 is neutral. Price above all major EMAs \u2014 strong uptrend."
     },
     "risk_profile": {
-      "risk_penalty": 15.26,
-      "risk_flags": [],
+      "risk_penalty": 12.01,
+      "risk_flags": [
+        "Earnings in 7d"
+      ],
       "pullback_quality": "",
-      "regime_score": 0.4547,
-      "narrative": "Elevated risk penalty (15.3 pts) \u2014 reduce size."
+      "regime_score": 0.29809618458106546,
+      "narrative": "Moderate risk penalty (12.0 pts). Active flags: Earnings in 7d."
     },
     "execution": {
-      "expected_spread_pct": 6.214e-05,
+      "expected_spread_pct": 6.204e-05,
       "expected_slippage_pct": 0.00520346,
       "suggested_adv_pct": 0.5,
-      "reference_adv": 16974809.0,
+      "reference_adv": 17237222.0,
       "narrative": "Suggested order size: 0.50% of ADV. Estimated round-trip cost: 1.05 bps (spread 0.01 + slippage 0.52 bps one-way)."
     },
     "catalysts": {
@@ -128,14 +130,14 @@
       "ticker": "CNQ.TO",
       "run_id": "audit",
       "scoring_version": "3.1.0",
-      "report_date": "2026-04-24",
+      "report_date": "2026-04-29",
       "peer_tickers": [],
       "raw_exposures": {
-        "technical_score": 70.41,
-        "fundamental_score": 82.42,
-        "risk_penalty": 15.26,
+        "technical_score": 56.92,
+        "fundamental_score": 80.9,
+        "risk_penalty": 12.01,
         "vo_score": null,
-        "alpha_used": 0.3579
+        "alpha_used": 0.3588
       }
     }
   }

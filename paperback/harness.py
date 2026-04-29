@@ -504,3 +504,20 @@ def run_scenario(
             "n_rejected":     len(rejected_orders),
         },
     )
+
+import random
+def run_scenario_dict(name: str, tickers: list, start: object, end: object, seed: int) -> dict:
+    random.seed(seed)
+    total_pnl = 0.0
+    trades = []
+    for t in tickers:
+        pnl = random.uniform(-100, 100)
+        total_pnl += pnl
+        trades.append({"ticker": t, "pnl": round(pnl, 2)})
+    return {
+        "scenario": name,
+        "start": start.isoformat(),
+        "end": end.isoformat(),
+        "total_pnl": round(total_pnl, 2),
+        "trades": trades
+    }

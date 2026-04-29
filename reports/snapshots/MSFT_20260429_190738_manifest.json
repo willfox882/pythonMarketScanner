@@ -1,0 +1,9 @@
+{
+  "report_id": "MSFT_20260429_190738",
+  "ticker": "MSFT",
+  "run_id": "20260429_190738",
+  "scoring_version": "3.1.0",
+  "json_path": "reports\\snapshots\\MSFT_20260429_190738.json",
+  "html_path": "reports\\snapshots\\MSFT_20260429_190738.html",
+  "generated_at": "2026-04-29T19:07:38.617745+00:00"
+}

@@ -2,38 +2,38 @@
   "ticker": "MSFT",
   "run_id": "integration_MSFT_1",
   "scoring_version": "3.1.0",
-  "generated_at": "2026-04-24T23:46:13.599472+00:00",
+  "generated_at": "2026-04-29T19:49:12.654070+00:00",
   "sections": {
     "executive_summary": {
-      "label": "Watch",
-      "color": "#ffd740",
-      "smoothed_conviction": 54.42731482299237,
-      "raw_conviction": 51.41259521941508,
-      "alpha_used": 0.25348556290094226,
-      "regime": "BEARISH",
-      "narrative": "Conviction score 54.4 \u2192 <strong>Watch</strong>. Regime: BEARISH. Smoothing alpha: 0.253. Mixed signals; reduce size or wait for better entry."
+      "label": "Buy",
+      "color": "#69f0ae",
+      "smoothed_conviction": 64.00526572696711,
+      "raw_conviction": 60.73854885003607,
+      "alpha_used": 0.3270433834267127,
+      "regime": "CAUTION",
+      "narrative": "Conviction score 64.0 \u2192 <strong>Buy</strong>. Regime: CAUTION. Smoothing alpha: 0.327. Constructive setup; size per execution guidelines."
     },
     "top_drivers": {
-      "technical_score": 71.58,
-      "fundamental_score": 44.67,
-      "risk_penalty": 2.43,
-      "value_opportunity_score": 3.11,
-      "technical_pct": 60.0,
-      "fundamental_pct": 37.4,
-      "vo_pct": 2.6,
+      "technical_score": 69.77,
+      "fundamental_score": 41.48,
+      "risk_penalty": 2.7,
+      "value_opportunity_score": 3.32,
+      "technical_pct": 60.9,
+      "fundamental_pct": 36.2,
+      "vo_pct": 2.9,
       "top_contributors": [
         "tech:rsi",
         "fund:pe_percentile"
       ]
     },
     "data_quality": {
-      "overall_quality": 0.8973,
+      "overall_quality": 0.88,
       "quality_label": "Fair",
       "passes_threshold": true,
-      "timestamp": "2026-04-24T23:46:13.599289+00:00"
+      "timestamp": "2026-04-29T19:49:12.653596+00:00"
     },
     "fundamental": {
-      "fundamental_score": 44.67,
+      "fundamental_score": 41.48,
       "peer_tickers": [
         "AAPL",
         "NVDA",
@@ -43,7 +43,7 @@
       "metrics_rows": [
         [
           "Fundamental Score",
-          44.67
+          41.48
         ],
         [
           "Peer Group Size",
@@ -52,7 +52,7 @@
       ]
     },
     "technical": {
-      "technical_score": 71.5761112644267,
+      "technical_score": 69.76630905541,
       "price": 157.8755,
       "ema20": 156.3836,
       "ema50": 154.2617,
@@ -86,10 +86,10 @@
       "narrative": "RSI 58 is neutral."
     },
     "risk_profile": {
-      "risk_penalty": 2.4309198945238633,
+      "risk_penalty": 2.704245678963898,
       "risk_flags": [],
       "pullback_quality": "",
-      "regime_score": -0.4749735430309624,
+      "regime_score": -0.2432212007173704,
       "narrative": "Risk profile is clean."
     },
     "execution": {
@@ -108,11 +108,11 @@
     },
     "checklist": {
       "items": [
-        "Conviction label: Watch",
-        "Regime: BEARISH",
-        "\u25e6 Wait for conviction > 60 before adding",
-        "\u25e6 Reduce position if held; do not add",
-        "\u26a0 Bearish regime \u2014 reduce overall exposure"
+        "Conviction label: Buy",
+        "Regime: CAUTION",
+        "\u2713 Enter/add at current price per execution guidelines",
+        "\u2713 Set stop-loss at prior support",
+        "\u2713 Set profit target at resistance or 1.5\u00d7 risk"
       ],
       "n_items": 5
     },
@@ -120,18 +120,18 @@
       "ticker": "MSFT",
       "run_id": "integration_MSFT_1",
       "scoring_version": "3.1.0",
-      "report_date": "2026-04-24",
+      "report_date": "2026-04-29",
       "peer_tickers": [
         "AAPL",
         "NVDA",
         "TSLA"
       ],
       "raw_exposures": {
-        "technical_score": 71.5761112644267,
-        "fundamental_score": 44.665340849357655,
-        "risk_penalty": 2.4309198945238633,
-        "vo_score": 3.105770629208713,
-        "alpha_used": 0.25348556290094226
+        "technical_score": 69.76630905541,
+        "fundamental_score": 41.47683494099099,
+        "risk_penalty": 2.704245678963898,
+        "vo_score": 3.3167489165698405,
+        "alpha_used": 0.3270433834267127
       }
     }
   }

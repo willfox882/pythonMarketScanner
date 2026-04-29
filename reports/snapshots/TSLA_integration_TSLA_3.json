@@ -2,48 +2,48 @@
   "ticker": "TSLA",
   "run_id": "integration_TSLA_3",
   "scoring_version": "3.1.0",
-  "generated_at": "2026-04-24T23:46:13.609275+00:00",
+  "generated_at": "2026-04-29T19:49:12.691822+00:00",
   "sections": {
     "executive_summary": {
-      "label": "Strong Buy",
-      "color": "#00e676",
-      "smoothed_conviction": 79.37989104092688,
-      "raw_conviction": 65.06747617609204,
-      "alpha_used": 0.36780622927779705,
-      "regime": "CAUTION",
-      "narrative": "Conviction score 79.4 \u2192 <strong>Strong Buy</strong>. Regime: CAUTION. Smoothing alpha: 0.368. Model has high confidence; monitor for catalyst confirmation."
+      "label": "Sell",
+      "color": "#ff6d00",
+      "smoothed_conviction": 41.32658656159031,
+      "raw_conviction": 60.913676243015374,
+      "alpha_used": 0.5188994707584715,
+      "regime": "BULLISH",
+      "narrative": "Conviction score 41.3 \u2192 <strong>Sell</strong>. Regime: BULLISH. Smoothing alpha: 0.519. Unfavourable risk/reward; avoid new positions."
     },
     "top_drivers": {
-      "technical_score": 46.95,
-      "fundamental_score": 72.64,
-      "risk_penalty": 2.12,
-      "value_opportunity_score": 0.04,
-      "technical_pct": 39.2,
-      "fundamental_pct": 60.7,
-      "vo_pct": 0.0,
+      "technical_score": 66.06,
+      "fundamental_score": 62.08,
+      "risk_penalty": 14.54,
+      "value_opportunity_score": 0.93,
+      "technical_pct": 51.2,
+      "fundamental_pct": 48.1,
+      "vo_pct": 0.7,
       "top_contributors": [
         "tech:rsi",
         "fund:pe_percentile"
       ]
     },
     "data_quality": {
-      "overall_quality": 0.8215,
-      "quality_label": "Fair",
+      "overall_quality": 0.9653,
+      "quality_label": "Good",
       "passes_threshold": true,
-      "timestamp": "2026-04-24T23:46:13.609091+00:00"
+      "timestamp": "2026-04-29T19:49:12.691374+00:00"
     },
     "fundamental": {
-      "fundamental_score": 72.64,
+      "fundamental_score": 62.08,
       "peer_tickers": [
         "AAPL",
         "MSFT",
         "NVDA"
       ],
-      "peer_rank": "2/5",
+      "peer_rank": "1/5",
       "metrics_rows": [
         [
           "Fundamental Score",
-          72.64
+          62.08
         ],
         [
           "Peer Group Size",
@@ -52,7 +52,7 @@
       ]
     },
     "technical": {
-      "technical_score": 46.94678148059656,
+      "technical_score": 66.05562993135484,
       "price": 157.8755,
       "ema20": 156.3836,
       "ema50": 154.2617,
@@ -86,11 +86,11 @@
       "narrative": "RSI 58 is neutral."
     },
     "risk_profile": {
-      "risk_penalty": 2.11981910092266,
+      "risk_penalty": 14.536299744166417,
       "risk_flags": [],
       "pullback_quality": "",
-      "regime_score": -0.25076404314718836,
-      "narrative": "Risk profile is clean."
+      "regime_score": 0.3893180925640013,
+      "narrative": "Moderate risk penalty (14.5 pts)."
     },
     "execution": {
       "expected_spread_pct": 0.0001,
@@ -108,30 +108,29 @@
     },
     "checklist": {
       "items": [
-        "Conviction label: Strong Buy",
-        "Regime: CAUTION",
-        "\u2713 Enter/add at current price per execution guidelines",
-        "\u2713 Set stop-loss at prior support",
-        "\u2713 Set profit target at resistance or 1.5\u00d7 risk"
+        "Conviction label: Sell",
+        "Regime: BULLISH",
+        "\u2717 Exit or avoid position",
+        "\u2717 Re-evaluate after next scoring run"
       ],
-      "n_items": 5
+      "n_items": 4
     },
     "appendix": {
       "ticker": "TSLA",
       "run_id": "integration_TSLA_3",
       "scoring_version": "3.1.0",
-      "report_date": "2026-04-24",
+      "report_date": "2026-04-29",
       "peer_tickers": [
         "AAPL",
         "MSFT",
         "NVDA"
       ],
       "raw_exposures": {
-        "technical_score": 46.94678148059656,
-        "fundamental_score": 72.64460498216886,
-        "risk_penalty": 2.11981910092266,
-        "vo_score": 0.03856380238318746,
-        "alpha_used": 0.36780622927779705
+        "technical_score": 66.05562993135484,
+        "fundamental_score": 62.0777219743451,
+        "risk_penalty": 14.536299744166417,
+        "vo_score": 0.9263451976725173,
+        "alpha_used": 0.5188994707584715
       }
     }
   }

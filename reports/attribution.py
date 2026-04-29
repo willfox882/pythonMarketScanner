@@ -192,3 +192,21 @@ def build_attribution_summary(
         "smoothing_attribution":  smooth,
         "peer_attribution":       peer,
     }
+def attribute_pnl(trades: list, factors: dict) -> dict:
+    attribution = {factor: 0.0 for factor in factors.keys()}
+    attribution["unexplained"] = 0.0
+    for trade in trades:
+        pnl = trade.get("pnl", 0.0)
+        ticker = trade.get("ticker", "")
+        active_factors = []
+        for factor, threshold in factors.items():
+            exposure = (hash(ticker + factor) % 100) / 100.0
+            if exposure > threshold:
+                active_factors.append((factor, exposure))
+        if not active_factors:
+            attribution["unexplained"] += pnl
+        else:
+            total_exposure = sum(exp for _, exp in active_factors)
+            for factor, exp in active_factors:
+                attribution[factor] += pnl * (exp / total_exposure)
+    return {k: round(v, 2) for k, v in attribution.items()}

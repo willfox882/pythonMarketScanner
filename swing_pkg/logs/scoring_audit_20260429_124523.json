@@ -1,0 +1,227 @@
+{
+  "CNQ.TO": {
+    "ticker": "CNQ.TO",
+    "timestamp": "2026-04-29T12:45:23.144907",
+    "scoring_version": "3.1.0",
+    "data_quality": {
+      "overall": 0.95,
+      "reduced_confidence": false,
+      "history_len": 257,
+      "info_present": true,
+      "financials_present": true
+    },
+    "conviction": {
+      "raw": 48.11,
+      "smoothed": 48.11,
+      "alpha_used": 0.3588,
+      "smoothing_init": "raw_fallback"
+    },
+    "component_vector": {
+      "technical": 56.92,
+      "fundamental": 80.9,
+      "risk_penalty": 12.01,
+      "vo_bonus": 0.0,
+      "valuation_adj": 0.5
+    },
+    "technical_audit": {
+      "trend": 1.0,
+      "momentum": 0.303,
+      "breakout": 0.567,
+      "volume": 0.0,
+      "volatility": 0.8
+    },
+    "fundamental_audit": {
+      "peer_method": "sector_only",
+      "sub_scores": {
+        "sector_value": 0.75,
+        "growth": 0.625,
+        "margin": 1.0,
+        "leverage": 0.852,
+        "accruals": 1.0
+      },
+      "sub_scores_shrunk": {}
+    },
+    "risk_audit": {
+      "penalty": 12.01,
+      "flags": [
+        "Earnings in 7d"
+      ],
+      "features": {
+        "ann_vol": 0.3497537176935804,
+        "beta": -0.7098016646470642,
+        "corr_spy": -0.28609790537211843,
+        "days_to_earnings": 7.0,
+        "debt_equity": 0.44455,
+        "dollar_volume": 1001208426.8633087,
+        "max_recent_gap_pct": 1.7418194522360535
+      }
+    },
+    "factor_audit": {
+      "market_beta": 0.0,
+      "condition_number": 0.0,
+      "notes": [
+        "Missing factor data: SPY",
+        "Missing factor data: IWM",
+        "Missing factor data: IVE",
+        "Missing factor data: IVW",
+        "Missing factor data: MTUM",
+        "Missing factor data: QUAL",
+        "Insufficient factor data: exposures set to zero"
+      ],
+      "r_squared": 0.0
+    },
+    "regime_audit": {
+      "score": 0.29809618458106546,
+      "label": "BULLISH"
+    }
+  },
+  "ENB.TO": {
+    "ticker": "ENB.TO",
+    "timestamp": "2026-04-29T12:45:23.178860",
+    "scoring_version": "3.1.0",
+    "data_quality": {
+      "overall": 0.95,
+      "reduced_confidence": false,
+      "history_len": 257,
+      "info_present": true,
+      "financials_present": true
+    },
+    "conviction": {
+      "raw": 38.77,
+      "smoothed": 38.77,
+      "alpha_used": 0.4202,
+      "smoothing_init": "raw_fallback"
+    },
+    "component_vector": {
+      "technical": 56.92,
+      "fundamental": 70.8,
+      "risk_penalty": 16.32,
+      "vo_bonus": 0.0,
+      "valuation_adj": -1.0
+    },
+    "technical_audit": {
+      "trend": 1.0,
+      "momentum": 0.303,
+      "breakout": 0.567,
+      "volume": 0.0,
+      "volatility": 0.8
+    },
+    "fundamental_audit": {
+      "peer_method": "sector_only",
+      "sub_scores": {
+        "sector_value": 0.625,
+        "growth": 0.875,
+        "margin": 0.55,
+        "leverage": 0.462,
+        "accruals": 1.0
+      },
+      "sub_scores_shrunk": {}
+    },
+    "risk_audit": {
+      "penalty": 16.32,
+      "flags": [
+        "Earnings in 8d"
+      ],
+      "features": {
+        "ann_vol": 0.3497537176935804,
+        "beta": -0.7098016646470642,
+        "corr_spy": -0.28609790537211843,
+        "days_to_earnings": 8.0,
+        "debt_equity": 1.6139599999999998,
+        "dollar_volume": 1001208426.8633087,
+        "max_recent_gap_pct": 1.7418194522360535
+      }
+    },
+    "factor_audit": {
+      "market_beta": 0.0,
+      "condition_number": 0.0,
+      "notes": [
+        "Missing factor data: SPY",
+        "Missing factor data: IWM",
+        "Missing factor data: IVE",
+        "Missing factor data: IVW",
+        "Missing factor data: MTUM",
+        "Missing factor data: QUAL",
+        "Insufficient factor data: exposures set to zero"
+      ],
+      "r_squared": 0.0
+    },
+    "regime_audit": {
+      "score": 0.29809618458106546,
+      "label": "BULLISH"
+    }
+  },
+  "TD.TO": {
+    "ticker": "TD.TO",
+    "timestamp": "2026-04-29T12:45:23.208350",
+    "scoring_version": "3.1.0",
+    "data_quality": {
+      "overall": 0.95,
+      "reduced_confidence": false,
+      "history_len": 257,
+      "info_present": true,
+      "financials_present": true
+    },
+    "conviction": {
+      "raw": 50.02,
+      "smoothed": 50.02,
+      "alpha_used": 0.3454,
+      "smoothing_init": "raw_fallback"
+    },
+    "component_vector": {
+      "technical": 56.92,
+      "fundamental": 74.99,
+      "risk_penalty": 11.03,
+      "vo_bonus": 0.0,
+      "valuation_adj": 3.5
+    },
+    "technical_audit": {
+      "trend": 1.0,
+      "momentum": 0.303,
+      "breakout": 0.567,
+      "volume": 0.0,
+      "volatility": 0.8
+    },
+    "fundamental_audit": {
+      "peer_method": "sector_only",
+      "sub_scores": {
+        "sector_value": 0.895,
+        "growth": 0.684,
+        "margin": 1.0,
+        "leverage": 0.5,
+        "accruals": 0.569
+      },
+      "sub_scores_shrunk": {}
+    },
+    "risk_audit": {
+      "penalty": 11.03,
+      "flags": [],
+      "features": {
+        "ann_vol": 0.3497537176935804,
+        "beta": -0.7098016646470642,
+        "corr_spy": -0.28609790537211843,
+        "days_to_earnings": 28.0,
+        "dollar_volume": 1001208426.8633087,
+        "max_recent_gap_pct": 1.7418194522360535
+      }
+    },
+    "factor_audit": {
+      "market_beta": 0.0,
+      "condition_number": 0.0,
+      "notes": [
+        "Missing factor data: SPY",
+        "Missing factor data: IWM",
+        "Missing factor data: IVE",
+        "Missing factor data: IVW",
+        "Missing factor data: MTUM",
+        "Missing factor data: QUAL",
+        "Insufficient factor data: exposures set to zero"
+      ],
+      "r_squared": 0.0
+    },
+    "regime_audit": {
+      "score": 0.29809618458106546,
+      "label": "BULLISH"
+    }
+  }
+}
