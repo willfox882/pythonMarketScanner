@@ -18,49 +18,59 @@ class TestRegimeScore:
     def test_output_in_range(self):
         for spy_z in [-3, -1, 0, 1, 3]:
             for vix_z in [-2, 0, 2]:
-                r = regime_score(spy_z, 0.0, vix_z, 0.0)
+                inputs = {"spy_ema": spy_z, "vix": vix_z}
+                r, _ = regime_score(inputs)
                 assert -1.0 <= r <= 1.0
 
     def test_all_zero_inputs_returns_zero(self):
-        r = regime_score(0.0, 0.0, 0.0, 0.0)
+        inputs = {"spy_ema": 0.0, "breadth": 0.0, "vix": 0.0, "yield_curve": 0.0}
+        r, _ = regime_score(inputs)
         assert abs(r) < 1e-10
 
     def test_strongly_bullish_inputs_positive(self):
-        r = regime_score(spy_ema_dev_z=3.0, adv_ratio_z=2.0, vix_z=-2.0, yield_trend_z=-1.0)
+        inputs = {"spy_ema": 3.0, "breadth": 2.0, "vix": -2.0, "yield_curve": -1.0}
+        r, _ = regime_score(inputs)
         assert r > 0.5
 
     def test_strongly_bearish_inputs_negative(self):
-        r = regime_score(spy_ema_dev_z=-3.0, adv_ratio_z=-2.0, vix_z=3.0, yield_trend_z=2.0)
+        inputs = {"spy_ema": -3.0, "breadth": -2.0, "vix": 3.0, "yield_curve": 2.0}
+        r, _ = regime_score(inputs)
         assert r < -0.5
 
     def test_tanh_formula_correctness(self):
-        alpha = [0.4, 0.25, -0.2, -0.15]
-        inputs = [1.0, 0.5, 1.0, 0.5]
-        expected = math.tanh(sum(a * s for a, s in zip(alpha, inputs)))
-        r = regime_score(*inputs)
+        weights = {"spy_ema": 0.4, "breadth": 0.25, "vix": -0.2, "yield_curve": -0.15}
+        inputs = {"spy_ema": 1.0, "breadth": 0.5, "vix": 1.0, "yield_curve": 0.5}
+        expected = math.tanh(sum(weights[k] * inputs[k] for k in weights))
+        r, _ = regime_score(inputs, weights=weights)
         assert abs(r - expected) < 1e-10
 
     def test_custom_weights(self):
-        custom_alpha = [1.0, 0.0, 0.0, 0.0]
-        r = regime_score(1.0, 0.0, 0.0, 0.0, alpha=custom_alpha)
+        custom_weights = {"spy_ema": 1.0, "breadth": 0.0, "vix": 0.0, "yield_curve": 0.0}
+        inputs = {"spy_ema": 1.0, "breadth": 0.0, "vix": 0.0, "yield_curve": 0.0}
+        r, _ = regime_score(inputs, weights=custom_weights)
         expected = math.tanh(1.0)
         assert abs(r - expected) < 1e-10
 
     def test_vix_negative_weight(self):
         """High VIX z-score (negative weight) should push score negative."""
-        r_high_vix = regime_score(0.0, 0.0, 3.0, 0.0)
-        r_low_vix = regime_score(0.0, 0.0, -3.0, 0.0)
+        inputs_high = {"vix": 3.0}
+        inputs_low = {"vix": -3.0}
+        r_high_vix, _ = regime_score(inputs_high)
+        r_low_vix, _ = regime_score(inputs_low)
         assert r_high_vix < r_low_vix
         assert r_high_vix < 0
 
     def test_yield_negative_weight(self):
-        r_rising = regime_score(0.0, 0.0, 0.0, 3.0)
-        r_falling = regime_score(0.0, 0.0, 0.0, -3.0)
+        inputs_rising = {"yield_curve": 3.0}
+        inputs_falling = {"yield_curve": -3.0}
+        r_rising, _ = regime_score(inputs_rising)
+        r_falling, _ = regime_score(inputs_falling)
         assert r_rising < r_falling
 
     def test_deterministic(self):
-        r1 = regime_score(1.5, 0.8, -0.5, -0.3)
-        r2 = regime_score(1.5, 0.8, -0.5, -0.3)
+        inputs = {"spy_ema": 1.5, "breadth": 0.8, "vix": -0.5, "yield_curve": -0.3}
+        r1, _ = regime_score(inputs)
+        r2, _ = regime_score(inputs)
         assert r1 == r2
 
 

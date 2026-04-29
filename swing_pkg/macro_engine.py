@@ -35,8 +35,13 @@ _SECTORS = {
 
 _MACRO_TICKERS = ["^VIX", "^TNX", "^IRX", "SPY", "TLT", "GLD", "DXY"] + list(_SECTORS)
 
-# Default regime score weights: [spy_ema_dev, adv_ratio, vix, yield_trend]
-_REGIME_WEIGHTS: List[float] = [0.4, 0.25, -0.2, -0.15]
+# Default regime score weights: spy_ema, breadth, vix, yield_curve
+_REGIME_WEIGHTS: dict[str, float] = {
+    "spy_ema": 0.4,
+    "breadth": 0.25,
+    "vix": -0.2,
+    "yield_curve": -0.15
+}
 
 
 # ---------------------------------------------------------------------------
@@ -44,40 +49,42 @@ _REGIME_WEIGHTS: List[float] = [0.4, 0.25, -0.2, -0.15]
 # ---------------------------------------------------------------------------
 
 def regime_score(
-    spy_ema_dev_z: float,
-    adv_ratio_z: float,
-    vix_z: float,
-    yield_trend_z: float,
-    alpha: Optional[List[float]] = None,
-) -> float:
+    inputs: dict[str, float],
+    weights: Optional[dict[str, float]] = None,
+) -> tuple[float, dict[str, float]]:
     """
     Compute continuous regime score in [-1, 1] via tanh.
 
-    r = tanh(sum_i alpha_i * s_i)
+    r = tanh(sum(weight_i * input_i))
 
     Positive r = bullish, negative r = bearish.
 
-    Default weights alpha = [0.4, 0.25, -0.2, -0.15]:
-      - SPY deviation from 50EMA z-score (positive = bullish)
-      - Advance/decline ratio z-score (positive = breadth bullish)
-      - VIX z-score (negative weight: high VIX = bearish)
-      - 10y yield trend z-score (negative weight: rising yields = headwind)
+    Default weights:
+      - spy_ema:     SPY deviation from 50EMA z-score (positive = bullish)
+      - breadth:     Advance/decline ratio z-score (positive = breadth bullish)
+      - vix:         VIX level z-score (negative weight: high VIX = bearish)
+      - yield_curve: 10y Treasury yield trend z-score (negative weight: rising yields = headwind)
 
     Args:
-        spy_ema_dev_z: SPY price deviation from 50-day EMA, z-scored.
-        adv_ratio_z:   Advance/decline ratio, z-scored.
-        vix_z:         VIX level, z-scored.
-        yield_trend_z: 10y Treasury yield trend, z-scored.
-        alpha:         Weight vector (len 4). Uses defaults if None.
+        inputs:  Dictionary of signal z-scores.
+        weights: Dictionary of weights. Uses _REGIME_WEIGHTS if None.
 
     Returns:
-        float in [-1.0, 1.0]
+        (score, drivers) where drivers is a dict of weighted contributions.
     """
-    if alpha is None:
-        alpha = _REGIME_WEIGHTS
-    signals = [spy_ema_dev_z, adv_ratio_z, vix_z, yield_trend_z]
-    raw = sum(a * s for a, s in zip(alpha, signals))
-    return float(np.tanh(raw))
+    if weights is None:
+        weights = _REGIME_WEIGHTS
+    
+    drivers = {}
+    total_raw = 0.0
+    for key, weight in weights.items():
+        val = inputs.get(key, 0.0)
+        contribution = val * weight
+        drivers[key] = round(contribution, 4)
+        total_raw += contribution
+    
+    score = float(np.tanh(total_raw))
+    return score, drivers
 
 
 def regime_score_from_closes(closes: pd.Series) -> tuple[float, str]:
@@ -103,7 +110,8 @@ def regime_score_from_closes(closes: pd.Series) -> tuple[float, str]:
     dev_z = ((dev - rolling_mean) / rolling_std).fillna(0.0)
     spy_z = float(dev_z.iloc[-1]) if not dev_z.empty else 0.0
 
-    score = regime_score(spy_z, 0.0, 0.0, 0.0)
+    inputs = {"spy_ema": spy_z, "breadth": 0.0, "vix": 0.0, "yield_curve": 0.0}
+    score, _ = regime_score(inputs)
 
     if score > 0.1:
         label = "BULLISH"
@@ -112,7 +120,7 @@ def regime_score_from_closes(closes: pd.Series) -> tuple[float, str]:
     else:
         label = "CAUTION"
 
-    return round(score, 4), label
+    return score, label
 
 
 # ---------------------------------------------------------------------------

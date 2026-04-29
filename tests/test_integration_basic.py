@@ -189,12 +189,13 @@ class TestIntegrationBasic:
     def test_regime_score_no_exception(self):
         """regime_score function handles all input ranges."""
         from swing_pkg.macro_engine import regime_score
-        for inputs in [
-            (0.0, 0.0, 0.0, 0.0),
-            (3.0, 2.0, -2.0, -1.0),
-            (-3.0, -2.0, 3.0, 2.0),
-        ]:
-            r = regime_score(*inputs)
+        test_inputs = [
+            {"spy_ema": 0.0, "breadth": 0.0, "vix": 0.0, "yield_curve": 0.0},
+            {"spy_ema": 3.0, "breadth": 2.0, "vix": -2.0, "yield_curve": -1.0},
+            {"spy_ema": -3.0, "breadth": -2.0, "vix": 3.0, "yield_curve": 2.0},
+        ]
+        for inputs in test_inputs:
+            r, _ = regime_score(inputs)
             assert -1.0 <= r <= 1.0
 
     def test_monitoring_report_no_exception(self, tmp_path):
